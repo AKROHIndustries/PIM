@@ -277,10 +277,11 @@ function setMode(m) { displayMode = m; render(); }
 
 function swatches(codes) {
   if (!codes) return '';
-  const list = codes.split(',').map(s => s.trim().replace(/^K/, '')).filter(Boolean);
+  // K-codes = kunststofkleur (kleur uit COLORMAP); C-codes = webbingkleur (neutraal bolletje).
+  const list = codes.split(',').map(s => s.trim()).filter(Boolean);
   const shown = list.slice(0, 10);
   let html = shown.map(c =>
-    `<span class="swatch" title="K${c}" style="background:${COLORMAP[c] || '#d5dade'}"></span>`).join('');
+    `<span class="swatch" title="${esc(c)}" style="background:${COLORMAP[c.replace(/^K/, '')] || '#d5dade'}"></span>`).join('');
   if (list.length > shown.length) html += `<span class="swatch more">+${list.length - shown.length}</span>`;
   return `<div class="card-colors">${html}</div>`;
 }

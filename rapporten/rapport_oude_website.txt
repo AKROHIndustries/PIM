@@ -1,0 +1,196 @@
+AKROH PIM — Rapport verrijking uit oude website (CSV 16-11-2023)
+Gegenereerd: 2026-12-14T17:08:45
+Modus: UITGEVOERD
+
+Oude-website-rijen: 636  -> gekoppeld aan 391 PIM-producten
+Aangevulde velden: 166  ({'Beschikbare kleurcodes': 87, 'Per doos': 67, 'Maatvoering': 12})
+
+======================================================================
+AANGEVULD
+======================================================================
+  B01438  Beschikbare kleurcodes   C027, C067
+  B01527  Beschikbare kleurcodes   C006
+  B01813  Beschikbare kleurcodes   C007, C010, C022, C040, C056, C027, C024
+  B01825  Beschikbare kleurcodes   C027
+  B01989  Beschikbare kleurcodes   C004, C006
+  B01994  Beschikbare kleurcodes   C009
+  B02074  Beschikbare kleurcodes   C002, C004, C005, C006, C007, C009, C010, C011, C012, C013, C016, C017, C022, C024, C027, C040, C046, C050, C071
+  B02080  Beschikbare kleurcodes   C006, C017, C007
+  B02246  Beschikbare kleurcodes   C007, C066, C011, C046, C008, C003, C006, C047, C005, C068, C027, C074, C076, C010
+  B02364  Beschikbare kleurcodes   C006, C017, C007
+  B02366  Beschikbare kleurcodes   C007, C066, C011, C046, C008, C003, C006, C047, C005, C068, C027, C074, C076, C010, C012, C022, C049, C024, C004, C002, C061, C009, C108, C045, C067, C070, C071
+  B02387  Beschikbare kleurcodes   C024, C006, C007
+  B02416  Beschikbare kleurcodes   C003, C006, C017, C007
+  B02439  Beschikbare kleurcodes   C027, C050, C012, C071, C007
+  B02514  Beschikbare kleurcodes   C007, C012
+  B02542  Beschikbare kleurcodes   C007, C005, C003, C006, C026
+  B02543  Beschikbare kleurcodes   C005, C007, C074, C102
+  B02573  Beschikbare kleurcodes   C003, C007
+  B02585  Per doos                 100
+  B02664  Beschikbare kleurcodes   C002, C004, C005, C006, C007, C009, C010, C011, C012, C013, C016, C017, C022, C024, C027, C040, C046, C050, C071
+  B02706  Beschikbare kleurcodes   C012, C025, C007, C015
+  B02732  Beschikbare kleurcodes   C012, C025, C007, C015
+  B02759  Beschikbare kleurcodes   C007, C066, C011, C046, C008, C003, C006, C047, C005, C068, C027, C074, C076, C010
+  B02773  Beschikbare kleurcodes   C007, C066, C011, C046, C008, C003, C006, C047, C005, C068, C027, C074, C076, C010
+  B02800  Beschikbare kleurcodes   C006, C041, C024, C026, C002, C003, C007, C080, C045, C040
+  B02806  Beschikbare kleurcodes   C006, C010, C004, C007, C013, C005, C012, C022, C024, C071
+  B02817  Beschikbare kleurcodes   C007, C003, C027, C002, C062, C071
+  B02821  Beschikbare kleurcodes   C007, C002, C003, C004, C005, C006, C008, C009, C010, C011, C020, C022, C024, C026, C027, C045, C049, C061, C066, C067, C068, C070, C071, C074, C076, C108
+  B02826  Beschikbare kleurcodes   C007, C002, C006, C027, C071
+  B02827  Beschikbare kleurcodes   C007, C024, C002, C003, C004, C005, C006, C009, C010, C012, C015, C017, C022, C027, C045, C050, C051, C066, C068, C074, C099, C105, C114
+  B02828  Beschikbare kleurcodes   C027, C066, C015, C005, C006, C024, C002, C007, C004, C012, C022
+  B02830  Beschikbare kleurcodes   C007, C005, C066, C004, C002, C024, C006, C061, C041, C099, C003, C022, C026, C012, C027, C017, C015, C009, C045, C071, C040, C065
+  B02831  Beschikbare kleurcodes   C007, C027, C006, C050, C049, C024, C002, C005
+  B02834  Beschikbare kleurcodes   C049, C047, C010, C002, C003, C007, C076, C026, C005, C017, C006, C027, C004
+  B02903  Beschikbare kleurcodes   C003, C099, C023, C020, C004, C010, C074, C093, C007, C061, C050, C002, C017, C006, C027, C009
+  B02904  Beschikbare kleurcodes   C027, C005, C050, C049, C002, C007
+  B02909  Beschikbare kleurcodes   C006, C002, C066, C005, C017, C022, C027, C007, C012, C024, C015
+  B02910  Beschikbare kleurcodes   C007, C022, C024, C012, C005, C068, C027
+  B03388  Beschikbare kleurcodes   C075, C096
+  B03580  Beschikbare kleurcodes   C075, C088
+  B03666  Beschikbare kleurcodes   C075, C096
+  B03708  Beschikbare kleurcodes   C075
+  B03709  Beschikbare kleurcodes   C029
+  B03839  Beschikbare kleurcodes   C028, C029
+  B04567  Beschikbare kleurcodes   C034, C087
+  B04604  Beschikbare kleurcodes   C082, C106, C024
+  B04829  Beschikbare kleurcodes   C032, C033, C044
+  B04833  Beschikbare kleurcodes   C030, C032, C033, C044, C048
+  B05242  Per doos                 10
+  B05242  Beschikbare kleurcodes   C075
+  B05442  Per doos                 100
+  B05442  Maatvoering              l = 40 mm / ø = 6 nn
+  B05534  Per doos                 10
+  B05534  Beschikbare kleurcodes   C032, C083
+  B05849  Beschikbare kleurcodes   C118
+  B05850  Per doos                 100
+  B05850  Beschikbare kleurcodes   C021, C055, C110
+  B06083  Per doos                 10
+  B06548  Per doos                 10
+  B07126  Per doos                 10
+  B07126  Beschikbare kleurcodes   C061
+  B07374  Per doos                 10
+  B07444  Beschikbare kleurcodes   C013, C007
+  B07509  Beschikbare kleurcodes   C018, C049, C002, C069
+  B07836  Per doos                 10
+  B07836  Beschikbare kleurcodes   C006, C012, C022, C017, C013, C002, C003, C085, C113, C122
+  B07837  Beschikbare kleurcodes   C018, C024, C012, C006, C007, C013
+  B07957  Beschikbare kleurcodes   C018, C049, C002
+  B08568  Beschikbare kleurcodes   C031, C035, C086, C112
+  B08569  Per doos                 10
+  B08569  Beschikbare kleurcodes   C031, C035, C086, C112
+  B08570  Per doos                 10
+  B08570  Beschikbare kleurcodes   C031, C035, C086, C050, C112
+  B08765  Beschikbare kleurcodes   C134, C135
+  B08766  Beschikbare kleurcodes   C123, C124
+  B08851  Per doos                 10
+  B08851  Beschikbare kleurcodes   C031, C035, C087
+  B08852  Per doos                 10
+  B08852  Beschikbare kleurcodes   C031, C035
+  B08853  Per doos                 10
+  B08853  Beschikbare kleurcodes   C031, C035
+  B08922  Per doos                 10
+  B08922  Beschikbare kleurcodes   C035, C030, C031, C087
+  B08923  Per doos                 10
+  B08923  Beschikbare kleurcodes   C031, C035
+  B08924  Per doos                 10
+  B08924  Beschikbare kleurcodes   C031, C035, C087
+  B09699  Beschikbare kleurcodes   C035
+  B09718  Beschikbare kleurcodes   C095
+  B09738  Beschikbare kleurcodes   C035
+  B10063  Per doos                 10
+  B10099  Per doos                 10
+  B10099  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B10102  Per doos                 10
+  B10102  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B10103  Per doos                 10
+  B10103  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B10711  Per doos                 10
+  B10711  Beschikbare kleurcodes   C075
+  B10892  Per doos                 10
+  B10892  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B10893  Per doos                 10
+  B10893  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B10894  Per doos                 10
+  B10894  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074, C068
+  B10927  Per doos                 10
+  B10927  Beschikbare kleurcodes   C026, C006, C002, C003, C007, C010, C024, C027, C046, C067, C074
+  B11572  Per doos                 10
+  B11572  Beschikbare kleurcodes   C083, C084, C091
+  B11854  Per doos                 10
+  B11854  Beschikbare kleurcodes   C083, C084, C091
+  B12433  Per doos                 10
+  B12433  Beschikbare kleurcodes   C007, C022, C012
+  B13896  Per doos                 10
+  B14619  Per doos                 10
+  B14619  Beschikbare kleurcodes   C033
+  B14722  Per doos                 1
+  B16626  Per doos                 10
+  B16626  Beschikbare kleurcodes   C030, C031, C032, C033, C034, C035, C086, C087
+  B16627  Per doos                 10
+  C03844  Per doos                 10
+  C03990  Beschikbare kleurcodes   K903, K301
+  D01913  Per doos                 10
+  D02983  Per doos                 10
+  D02983  Maatvoering              S / M / L / XL / 2XL / 3XL / 4XL
+  D04378  Per doos                 100
+  D05172  Per doos                 10
+  D06190  Maatvoering              l = 140 cm / w = 4
+  D06618  Beschikbare kleurcodes   K504, K902
+  D06684  Maatvoering              l = 50 cm
+  D08162  Per doos                 1
+  D08162  Maatvoering              ø = 4 mm / l = 100 m
+  D08625  Per doos                 1
+  F03065  Per doos                 1
+  F03066  Per doos                 1
+  F04976  Per doos                 5
+  G02155  Per doos                 100
+  G05822  Beschikbare kleurcodes   K301
+  G07121  Per doos                 100
+  G99097  Per doos                 12
+  G99895  Per doos                 10
+  G99895  Maatvoering              l = 10 cm / 16 cm
+  H01617  Per doos                 10
+  H02001  Per doos                 10
+  H02925  Per doos                 10
+  H07010  Maatvoering              l = 8,5 + 0,5 mtr
+  H07175  Per doos                 10
+  H07176  Per doos                 10
+  H07365  Per doos                 100
+  K01865  Per doos                 100
+  K04372  Per doos                 10
+  K04372  Maatvoering              w x l = 5x50, / 6x60, 7x70, 8x80, 9x90, / 10x100, 11x110, 12x140 and 14x180
+  K04883  Per doos                 10
+  K04883  Maatvoering              w x l = 5x50, 6x60, 7x70, 8x80, / 9x90, 10x100, 11x110, 12x140, 14x180
+  K07522  Per doos                 10
+  K07523  Per doos                 10
+  K07524  Per doos                 10
+  K07525  Per doos                 10
+  K07526  Per doos                 10
+  M02950  Maatvoering              l = 118 mm, 158 mm, 178 mm, 198 mm, 228 mm, 248 mm, / 278 mm, 298 mm / ø = 22 mm
+  M02951  Per doos                 100
+  M02951  Maatvoering              l = 118 mm, 158 mm, 178 mm, 198 mm, 228 mm, 248 mm, / 278 mm, 298 mm / ø = 26 mm
+  M02953  Per doos                 100
+  M06702  Per doos                 10
+  M06702  Maatvoering              l = 0.5 - 1 mtr
+  N99501  Per doos                 1
+
+======================================================================
+OVERGESLAGEN — meerdere verschillende waarden in de oude site
+======================================================================
+  (geen)
+
+======================================================================
+NIET VERTAALDE KLEURCODES (niet in de kleurenwaaier)
+======================================================================
+  M001   bij 54 product(en): C04890, G99895, K01856, K01865, K01882, K01969, K01980, K02513, K02860, K03423, K03435, K03441, K03512, K03539, K03558, K03577, K03717, K03858, K03861, K03862, K03867, K03868, K03869, K03880, K03881, K03884, K03956, K03958, K03988, K04372, K04554, K04556, K04859, K04866, K04871, K04872, K04875, K04878, K04883, K05876, K05877, K05879, K06559, K06959, K07518, K07519, K07520, K07521, K07522, K07523, K07524, K07525, K07526, K07855
+  X001   bij 9 product(en): B01994, B02246, B02759, B02773, B05242, B08765, B08766, B09718, B09738
+  K004   bij 4 product(en): D08159, D08624, D08625, F01981
+  C116   bij 2 product(en): D02982, D02983
+  K003   bij 2 product(en): D08162, F01981
+  K001   bij 2 product(en): F01037, F01981
+  M002   bij 2 product(en): K03889, K03966
+  K002   bij 1 product(en): D08161
+  K005   bij 1 product(en): F01037
+  K008   bij 1 product(en): F01981
+  K010   bij 1 product(en): F01981
