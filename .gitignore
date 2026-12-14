@@ -227,3 +227,8 @@ pim.db
 *.db-journal
 *.db-wal
 *.db-shm
+
+# AKROH PIM: lokale data, niet in GitHub
+uploads/
+bronnen/
+V99742-K910-S001.zip

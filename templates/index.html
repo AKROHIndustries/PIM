@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKROH PIM</title>
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<script>
+  window.PIM_USER = {{ username|tojson }};
+  window.PIM_ROLE = {{ role|tojson }};
+</script>
+
+<div class="shell">
+  <!-- ─────────── Sidebar ─────────── -->
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="/static/logo_white.svg" alt="AKROH" class="brand-logo">
+      <p>Product Information</p>
+    </div>
+
+    <nav class="nav" id="mainnav">
+      <button class="nav-item active" data-view="products">
+        <svg viewBox="0 0 24 24"><path d="M21 8.5v7a2 2 0 0 1-1 1.73l-6 3.5a2 2 0 0 1-2 0l-6-3.5A2 2 0 0 1 5 15.5v-7a2 2 0 0 1 1-1.73l6-3.5a2 2 0 0 1 2 0l6 3.5a2 2 0 0 1 1 1.73Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.3 7.2 13 11.5l7.7-4.3M13 21.5v-10" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        Producten
+      </button>
+      <button class="nav-item admin-only" data-view="audit">
+        <svg viewBox="0 0 24 24"><path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        Wijzigingslog
+      </button>
+      <button class="nav-item admin-only" data-view="users">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 19c.6-3.2 2.9-5 5.5-5s4.9 1.8 5.5 5M16 4.6a3.4 3.4 0 0 1 0 6.7M17.5 14.2c1.9.6 3.1 2.1 3.5 4.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        Gebruikers
+      </button>
+    </nav>
+
+    <div class="side-section" id="side-quality">
+      <h3>Kwaliteit</h3>
+      <div id="qualfilter"></div>
+    </div>
+
+    <div class="side-section" id="side-soort">
+      <h3>Productsoort</h3>
+      <div id="soortfilter"></div>
+    </div>
+
+    <div class="side-section" id="side-cats">
+      <h3>Categorie</h3>
+      <div id="catfilters"></div>
+    </div>
+
+    <div class="side-foot">
+      <div class="userchip">
+        <div class="avatar" id="avatar"></div>
+        <div class="uinfo">
+          <b id="uname"></b>
+          <small id="urole"></small>
+        </div>
+        <button class="iconbtn" title="Uitloggen" onclick="logout()">
+          <svg viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ─────────── Main ─────────── -->
+  <div class="main">
+    <header class="topbar">
+      <div class="searchwrap" id="searchwrap">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" placeholder="Zoek op artikelnummer, naam, kleur, materiaal…">
+      </div>
+      <div class="topstats" id="topstats"></div>
+      <div class="topactions">
+        <div class="dropdown">
+          <button class="btn ghost" id="exportbtn">Exporteren ▾</button>
+          <div class="dropdown-menu">
+            <a href="/api/export/csv">CSV (puntkomma, Excel)</a>
+            <a href="/api/export/json">JSON (incl. afbeeldingspaden)</a>
+          </div>
+        </div>
+        <button class="btn primary admin-only" onclick="openImport()">↑ Importeren</button>
+      </div>
+    </header>
+
+    <div class="content" id="content"></div>
+  </div>
+</div>
+
+<!-- ─────────── Drawer ─────────── -->
+<div class="overlay" id="overlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer"></div>
+
+<!-- ─────────── Toast ─────────── -->
+<div class="toast" id="toast"></div>
+
+<!-- ─────────── Import-modal ─────────── -->
+<div class="modal" id="importmodal">
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2>Producten importeren</h2>
+      <button class="modal-x" onclick="closeImport()">×</button>
+    </div>
+    <div class="modal-body" id="importbody">
+      <div id="importstep1">
+        <p class="modal-lead">
+          Kies een bestand uit TimeLine (of een ander ERP-systeem) om artikelen
+          bij te werken en nieuwe artikelen aan het PIM toe te voegen.
+        </p>
+        <div class="fileupload">
+          <label class="btn light" style="cursor:pointer">
+            Bestand kiezen…
+            <input type="file" accept=".csv,.tsv,.xlsx" style="display:none" onchange="pickedFile(this.files[0])">
+          </label>
+          <span id="filename" style="margin-left:12px; color: var(--ink-soft);">geen bestand gekozen</span>
+        </div>
+        <div class="modal-hints">
+          <b>Ondersteunde bestanden:</b> Excel (.xlsx), CSV of TSV<br>
+          <b>Vereiste kolom:</b> een kolom met artikelnummer (bv. "Artikelnr", "Artikelnummer", "SKU")<br>
+          <b>Herkende kolommen:</b> Naam EN, Naam NL, Omschrijving, Categorie, Productsoort,
+          Lengte, Breedte, Hoogte, Diameter, Diepte, Gewicht, MOQ, Per doos, Per pallet,
+          Kleuren, Materiaal, en meer. Andere kolommen worden overgeslagen.<br><br>
+          <b>Werkwijze:</b> ERP is leidend. Bestaande PIM-producten worden bijgewerkt
+          met de importwaarden. Nieuwe artikelen worden aangemaakt. Producten die niet
+          in het bestand staan blijven ongewijzigd.
+        </div>
+      </div>
+      <div id="importstep2" style="display:none">
+        <div id="preview_content"></div>
+      </div>
+    </div>
+    <div class="modal-foot" id="importfoot">
+      <button class="btn light" onclick="closeImport()">Annuleren</button>
+      <span class="spacer"></span>
+      <button class="btn primary" id="importbtn" onclick="commitImport()" disabled>Importeren</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

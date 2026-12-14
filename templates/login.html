@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKROH PIM — Inloggen</title>
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<style>
+  :root {
+    --slate: #333f48;
+    --slate-deep: #2b373f;
+    --lime: #cedc00;
+    --ink: #1c2429;
+    --line: #46535d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(150deg, var(--slate-deep) 0%, var(--slate) 55%, #3d4b56 100%);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+  }
+  /* subtiel raster op de achtergrond */
+  body::before {
+    content: ''; position: fixed; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+    background-size: 44px 44px;
+    pointer-events: none;
+  }
+  .panel {
+    width: 400px; max-width: 92vw;
+    background: rgba(43,55,63,.72);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 42px 40px 36px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 24px 60px rgba(0,0,0,.35);
+    position: relative;
+  }
+  .panel::before {
+    content: ''; position: absolute; top: 0; left: 40px; right: 40px; height: 3px;
+    background: var(--lime); border-radius: 0 0 3px 3px;
+  }
+  .brand { text-align: center; margin-bottom: 34px; }
+  .brand-logo { width: 240px; height: auto; margin: 0 auto 4px; display: block; }
+  .brand p {
+    font-size: 10px; letter-spacing: .28em; text-transform: uppercase;
+    color: #9fadb6; margin-top: 14px; font-weight: 600;
+  }
+  label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .08em;
+          text-transform: uppercase; color: #aab8c1; margin: 0 0 6px; }
+  input {
+    width: 100%; padding: 12px 14px; margin-bottom: 18px;
+    background: rgba(28,36,41,.85); border: 1px solid var(--line); border-radius: 7px;
+    color: #fff; font-size: 15px; font-family: inherit;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  input:focus { outline: none; border-color: var(--lime); box-shadow: 0 0 0 3px rgba(206,220,0,.15); }
+  button {
+    width: 100%; padding: 13px; margin-top: 4px;
+    background: var(--lime); color: var(--ink);
+    border: none; border-radius: 7px; font-size: 15px; font-weight: 800;
+    letter-spacing: .04em; cursor: pointer; font-family: inherit;
+    transition: transform .08s, filter .15s;
+  }
+  button:hover { filter: brightness(1.07); }
+  button:active { transform: translateY(1px); }
+  .error {
+    background: rgba(179,64,47,.18); border: 1px solid rgba(214,92,74,.45);
+    color: #ffb4a6; font-size: 13px; padding: 10px 13px; border-radius: 7px;
+    margin-bottom: 16px; display: none;
+  }
+  .error.show { display: block; }
+  .foot { text-align: center; margin-top: 26px; font-size: 11px; color: #78868f; letter-spacing: .05em; }
+</style>
+</head>
+<body>
+  <form class="panel" id="loginform" autocomplete="on">
+    <div class="brand">
+      <img src="/static/logo_white.svg" alt="AKROH" class="brand-logo">
+      <p>Product Information Management</p>
+    </div>
+    <div class="error" id="err"></div>
+    <label for="u">Gebruikersnaam</label>
+    <input id="u" name="username" autocomplete="username" autofocus required>
+    <label for="p">Wachtwoord</label>
+    <input id="p" name="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Inloggen</button>
+    <div class="foot">AKROH Industries · intern systeem</div>
+  </form>
+<script>
+document.getElementById('loginform').addEventListener('submit', async e => {
+  e.preventDefault();
+  const err = document.getElementById('err');
+  err.classList.remove('show');
+  const res = await fetch('/api/login', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      username: document.getElementById('u').value,
+      password: document.getElementById('p').value
+    })
+  });
+  if (res.ok) { location.href = '/'; }
+  else {
+    const d = await res.json().catch(() => ({}));
+    err.textContent = d.error || 'Inloggen mislukt';
+    err.classList.add('show');
+  }
+});
+</script>
+</body>
+</html>

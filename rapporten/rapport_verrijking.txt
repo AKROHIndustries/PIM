@@ -1,0 +1,144 @@
+AKROH PIM — Rapport verrijking uit artikellijst
+Gegenereerd: 2026-07-07T08:42:12
+Bron: Artikellijst_omnummering_AKROH_09-06-2026.xlsx
+
+======================================================================
+
+SAMENVATTING
+  Producten in PIM:               495
+  Producten bijgewerkt:           317
+  Nieuwe productsoort:            290
+  Gecorrigeerde productsoort:     25
+  Aangevulde kleuren:             2
+  Aangevulde gewichten:           5
+  Aangevulde materialen:          0
+  Aangevulde oude artikelnummers: 0
+
+======================================================================
+
+AANDACHTSPUNT 1 — Productsoort gewijzigd (25)
+De volgende producten hadden een productsoort die volgens de
+officiele artikellijst niet klopte. Controleer deze steekproefsgewijs:
+
+  B02585: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B04885: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B05442: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06001: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06061: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06540: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06548: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B06704: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06842: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B06843: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B06886: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B07374: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B10063: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B10510: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B10512: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B13006: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B13040: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B13077: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B13164: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B13680: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B13896: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B14722: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+  B14807: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B16480: Atelier (webbing) -> Inkoop   (artikelgroep(en) in lijst: HNDA)
+  B16481: Atelier (webbing) -> Spuitgiet   (artikelgroep(en) in lijst: SPGA)
+
+======================================================================
+
+AANDACHTSPUNT 2 — In PIM maar NIET in artikellijst (89)
+Deze artikelen staan wel in het PIM maar niet in de verkoop-artikellijst.
+Mogelijk verkeerd uit de catalogus gelezen (bv marketing-teksten) of
+uit-productie-genomen. Controleer of deze in het PIM horen te staan.
+
+  B02044: Heavy duty d-ring 40 mm
+  B02782: Strong collar that fits every cow
+  B02832: Leather reinforced 40 mm
+  B03069: Available in many different lengths and colours
+  B03560: And d-ring, leather reinforced 50 mm
+  B04799: Collar for small animals with oval buckle 28 mm
+  B04835: Strap for buckets
+  B04840: Hollow ankle webbing for transponder 40 mm
+  B04847: Ankle webbing with simple buckle 40 mm
+  B05794: Ankle strap velcro 38 mm
+  B08605: And o-rings
+  B08736: Down part single, 25 mm with snap & clamping plates
+  B08768: Down part with d-ring
+  B10081: Halter calf with d-ring 40 mm, with 2x roll buckle
+  B11163: Strap with panic snap, chain 02 and biner 25 mm
+  B111926: Strap with panic snap and o-ring 30 mm
+  B12100: Contact AKROH for more information
+  B12165: Webbing by roll, 50 mm
+  B12845: Webbing by roll, 40 mm
+  B12846: Webbing by roll, 25 / 27 mm
+  B12917: Cotton webbing
+  B16630: Dog leash 01
+  B99197: Belly girth
+  B99610: Belt for self-insemination of sows
+  B99615: Cattle belly band
+  C01173: Also possible
+  C01516: Clip-on crs
+  C05229: Ear tag for sheep and goats 01
+  C05230: Transponder for sheep and goats 01
+  C05231: Ear tag for sheep and goats 02
+  C05232: Ear tag for sheep and goats 03
+  C05234: Ear tag for pigs 01
+  C05235: Ear tag for small animals
+  C05236: Pin 01
+  C05237: Plate 01
+  C05238: Plate 02
+  C05998: Ear tag remover
+  F03685: Calving straps
+  F04174: Teat 03
+  G01002: Mineral / salt lick holder
+  G01006: Rectangular feeder for horses, 15 liter
+  G01007: Hanging feeder for horses, 12 liter
+  G03114: Hoof knife 02
+  G04105: Ruminal magnet 02
+  G06730: Machine cone 115 x 70 x 60 mm
+  G08191: Fence post
+  G09547: Feed bin 01
+  G10004: Wheelbarrow for kids
+  G99008: 
+  G99009: 3
+  H01002: Aluminium edged
+  H02002: Flex bag bucket 15 liter
+  H02003: Flex bag bucket 15 liter
+  H02004: Flex bag bucket 12 liter
+  H02005: Flex bag bucket 25 liter
+  H02006: Flex bag bucket 42 liter
+  H02007: Flex bag bucket 60 liter
+  H02093: Feeding bowl 8 liter, custom printed
+  H02135: Lid for bucket 12 liter
+  H02723: Feeding bowl 5 liter, custom printed
+  H04788: Bucket holder
+  H05721: Transparent dosing cup 02
+  H05818: Transparent dosing cup 01
+  H05819: Transparent dosing cup 03
+  H07177: 
+  H07178: 
+  K02870: 
+  K03223: Luxury metal buckle
+  K03224: Automatic buckle
+  K03515: 
+  K03857: 
+  K03955: Buckles
+  K04425: Trigger snap 27 mm
+  K04873: 
+  K05508: Clamping plate 02
+  K06734: Plastic buckle 08 40 mm
+  K06769: Riveting plate 02
+  K06968: 
+  K07389: Chain 02
+  L99694: Showroom plate
+  M02952: Distance holder screw-thread 10 mm, purple, hole 22 mm
+  M06362: Boarding clamp
+  N98002: Plastic pallet 01
+  N99001: Bottle opener including key ring
+  N99119: Coins
+  N99195: Belt 02 with luxury metal buckle
+  N99196: Belt 02 with automatic buckle
+  N99222: Luggage holder mini
+  N99814: Canvas belt 20 mm

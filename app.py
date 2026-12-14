@@ -762,7 +762,19 @@ def api_stats():
     db = get_db()
     total = db.execute('SELECT COUNT(*) c FROM products').fetchone()['c']
     cats = db.execute(f'SELECT COUNT(DISTINCT "{COLMAP["Categorie"]}") c FROM products').fetchone()['c']
-    check = db.execute(f'SELECT COUNT(*) c FROM products WHERE "{COLMAP["Controleren"]}" != \'\'').fetchone()['c']
+
+    # "Te controleren" = handmatige opmerking OF geen afmeting OF geen foto.
+    dim_cols = [COLMAP[f] for f in ('Lengte (cm)', 'Breedte (cm)', 'Hoogte (cm)',
+                                    'Diameter (cm)', 'Diepte (cm)', 'Inhoud', 'Maatvoering')]
+    codes_with_img = {r['product_code'] for r in
+                      db.execute('SELECT DISTINCT product_code FROM images').fetchall()}
+    check = 0
+    for r in db.execute('SELECT * FROM products').fetchall():
+        manual = (r[COLMAP['Controleren']] or '').strip()
+        has_dim = any((r[c] or '').strip() for c in dim_cols)
+        has_img = r[COLMAP['Artikelnummer']] in codes_with_img
+        if manual or not has_dim or not has_img:
+            check += 1
     with_img = db.execute('SELECT COUNT(DISTINCT product_code) c FROM images').fetchone()['c']
     return jsonify(total=total, categories=cats, needs_check=check, with_images=with_img)
 

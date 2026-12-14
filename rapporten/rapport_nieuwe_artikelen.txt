@@ -1,0 +1,679 @@
+AKROH PIM — Rapport 558 nieuwe artikelen uit verkooplijst
+================================================================================
+
+Totaal nieuwe basis-artikelen (verkoop=1 in lijst, niet in PIM): 558
+
+Verdeling per hoofdcategorie:
+  B: 48
+  C: 18
+  D: 3
+  F: 12
+  G: 3
+  H: 37
+  K: 11
+  L: 6
+  M: 5
+  N: 30
+  V: 323
+  Z: 62
+
+V = klantspecifieke producten (Lely, Datamars enz.) - meestal niet voor eindklant
+Z = loonspuitgietwerk voor derden - meestal niet voor eindklant
+
+================================================================================
+
+MOGELIJK DICHTBIJ BESTAAND PIM-PRODUCT (15)
+Deze nieuwe artikelen lijken sterk op iets dat al in het PIM staat.
+Kijk of het een variant is (dan koppelen aan bestaand product),
+of een echt nieuw product (dan apart toevoegen).
+
+Formaat: NIEUWE_CODE  ~ BESTAANDE_CODE  (similarity)
+  nieuw:     omschrijving uit artikellijst
+  bestaand:  naam in PIM
+
+F01994  ~  F01993  (84%)
+  nieuw:    Calf coat-Premium XL- Zwart
+  bestaand: Calf coat premium L
+
+F04071  ~  F04970  (81%)
+  nieuw:    Calf feeding bucket 01 Blauw
+  bestaand: Calf feeding bucket 01 complete
+
+B06848  ~  B06842  (77%)
+  nieuw:    Ankle strap10 plastic ribbed blank Geel
+  bestaand: Ankle strap plastic, holes, blank
+
+B06916  ~  B06842  (77%)
+  nieuw:    Ankle strap 05 plastic holes print Geel
+  bestaand: Ankle strap plastic, holes, blank
+
+B04517  ~  B04604  (76%)
+  nieuw:    Collar with thorn buckle 35 mm Ye/BL
+  bestaand: Collar without buckle 30 mm
+
+H01905  ~  H01906  (74%)
+  nieuw:    Snowgrainshovel360mmAlu edgedhandleZwart
+  bestaand: Snow-grain pusher 480 mm, alu edged, handle
+
+H01908  ~  H01906  (72%)
+  nieuw:    Snow-Grain shovel 480 mm, handle Zwart
+  bestaand: Snow-grain pusher 480 mm, alu edged, handle
+
+B02636  ~  B02416  (70%)
+  nieuw:    Collar oval buckle beltkeeper 40mm GrWit
+  bestaand: Collar with roll buckle and metal belt keeper 40 mm
+
+H01039  ~  H01151  (69%)
+  nieuw:    Slurry scraper 01 glasfiber stick Blauw
+  bestaand: Slurry scraper plastic
+
+H01907  ~  H01906  (67%)
+  nieuw:    Snow-Grain shovel 360 mm, handle Blauw
+  bestaand: Snow-grain pusher 480 mm, alu edged, handle
+
+H01698  ~  H01151  (66%)
+  nieuw:    Slurry scraper 01 aluminium stick Blauw
+  bestaand: Slurry scraper plastic
+
+B06078  ~  B06704  (61%)
+  nieuw:    Ankle strap 09 ribbed printed Wit
+  bestaand: Ankle strap 07 for cows
+
+F06103  ~  F06101  (61%)
+  nieuw:    Anti-Drinker Geel
+  bestaand: Antimilker small
+
+H01677  ~  H01637  (60%)
+  nieuw:    Stick for silage / manure pusher Zwart
+  bestaand: Stick for slurry scraper
+
+H02219  ~  H02695  (60%)
+  nieuw:    Flex bucket 12L Antraciet
+  bestaand: Bucket 12 liter
+
+
+================================================================================
+
+VOLLEDIGE LIJST NIEUWE ARTIKELEN PER HOOFDCATEGORIE
+
+── B ── (48 artikelen)
+  B01081  [Atelier (webbing) ]   364g  Kalf halsterD 40mm leerA040 C006Zw/Ge
+  B01651  [Atelier (webbing) ]      -  Kalverhals 40mm gesp lus ext schalmen Zw
+  B02003  [Atelier (webbing) ]   200g  Halsband rolgesp m ogen 40mm passant WZ
+  B02005  [Atelier (webbing) ]   205g  Top nr blanco 25 st zak-Blauw Lasergrijs
+  B02008  [Atelier (webbing) ]   256g  Halsband doorngesp 40mm+buckle 399862 Z
+  B02024  [Spuitgiet         ]      -  Top nmbr02 Blank Rotated vers-25st -Wit
+  B02207  [Atelier (webbing) ]   136g  Halsb ov schalm 399862 38mm A195 C143R
+  B02247  [Atelier (webbing) ]      -  Halsb rolgesp Oring 399856 40mml C006Z/G
+  B02434  [Atelier (webbing) ]      -  HalsbandDoorngesp Verst Leer 35mm Ye/BL
+  B02451  [Atelier (webbing) ]   147g  Halsband 26mmD-Ring3xBuckle 26mmC129Zw/B
+  B02452  [Atelier (webbing) ]      -  Halsbandkunststof gesp + gewicht Urban
+  B02552  [Atelier (webbing) ]      -  Hlsbndschlm (399862)40mm passant 01Ful02
+  B02561  [Atelier (webbing) ]      -  Neckl thrn bckle 40mm blt kpr LBl/Gee
+  B02562  [Atelier (webbing) ]      -  Neckl th b o ring 40mm nylon LBl/Gee
+  B02563  [Atelier (webbing) ]      -  Neckl thrn ring nylon b.ke 40mm LBl/Gee
+  B02564  [Atelier (webbing) ]      -  Neckl w. oval b. belt k oval r40mm LBl/G
+  B02565  [Atelier (webbing) ]      -  Neckl o ring 40mm b.k.+Dwn P. LBl/Geel
+  B02566  [Atelier (webbing) ]      -  Neckl. 399858 b.k. 399040 399882 LBl/G
+  B02574  [Atelier (webbing) ]      -  Neckl double l.web leat belt k50mm Wh/Bl
+  B02582  [Atelier (webbing) ]      -  Neckl belt oval ring 399862 LichtBl/Geel
+  B02606  [Atelier (webbing) ]      -  Neckl roll b dbl D-ring ext o.r 50mm Z/G
+  B02636  [Atelier (webbing) ]   153g  Collar oval buckle beltkeeper 40mm GrWit
+  B02675  [Atelier (webbing) ]      -  HB rolgesp schalm 399862 leer verst. G/W
+  B02810  [Atelier (webbing) ]   132g  HB ovalen gesp 4mm (399862) pass. Ful02
+  B02811  [Atelier (webbing) ]      -  Halsbandknelgesp 40 mm 2 passanten Ful02
+  B02820  [Atelier (webbing) ]   129g  HalsbandSchalmgesp (399863) C007WitZwart
+  B04517  [Atelier (webbing) ]      -  Collar with thorn buckle 35 mm Ye/BL
+  B04785  [Atelier (webbing) ]      -  Collar strap upper Lcr A040 C074O/Zart
+  B05084  [Atelier (webbing) ]      -  Pootband08pr leer 40 mm A140 C138Gr/Zw
+  B05445  [Atelier (webbing) ]      -  Webbing Strap 40mm A060 C022Zwart
+  B05613  [Atelier (webbing) ]      -  Enkelbandschalmgesp (399958) 25mm Bl
+  B05840  [Atelier (webbing) ]      -  Pootbandje transponder C019WitBlauw
+  B05847  [Atelier (webbing) ]    60g  Enkelbandovalen gesp 40 mm A040 C068Rood
+  B06078  [Spuitgiet         ]      -  Ankle strap 09 ribbed printed Wit
+  B06848  [Spuitgiet         ]    25g  Ankle strap10 plastic ribbed blank Geel
+  B06916  [Spuitgiet         ]      -  Ankle strap 05 plastic holes print Geel
+  B07001  [Atelier (webbing) ]   370g  Pootband 06 rolgesp plat dring 25mmC024B
+  B08611  [Atelier (webbing) ]      -  Dwn prt hk 399859 cl pl 399508 LBl/Ge
+  B09715  [Atelier (webbing) ]      -  Binding cattle dbl layer wb ring Wit/Grn
+  B10029  [Inkoop            ]   156g  Schuifhalster 02 koe 7Oranje
+  B10085  [Atelier (webbing) ]      -  HalsterO-ring leer koe-A015 25mmC033Bl
+  B10088  [Atelier (webbing) ]      -  Haster stierkeelband A040 C007WitZwart
+  B10511  [Inkoop            ]      -  Schuifhalster Pink- Oranje
+  B15845  [Atelier (webbing) ]  1185g  Band 40 mm A040 C022Zwart
+  B15846  [Atelier (webbing) ]      -  Band 25/27/50/60/62/70 mm, in mtr. A017
+  B16767  [Atelier (webbing) ]      -  Dog collar 40mm molded plast bkl Lely01
+  B99032  [Atelier (webbing) ]   337g  Pootb05 o-ring 50 mmA185 50mmC141Donkerg
+  B99117  [Atelier (webbing) ]      -  Poothijsband 03 A040 C022Zwart
+
+── C ── (18 artikelen)
+  C01001  [Spuitgiet         ]   212g  CRS 1-C kokernr 48x59-10 st p/ds G/Z NR0
+  C01008  [Spuitgiet         ]      -  Set schuifnrs R/W 9.1185.0450.5 R/W Ass
+  C01009  [Spuitgiet         ]      -  Halsbnrs 0-9 Rd 10ST 911850128.6 R/W Ass
+  C01010  [Spuitgiet         ]      -  Halsbandnrs 0 Rood 10ST 911850118.3 R/W0
+  C01011  [Spuitgiet         ]      -  Halsbandnrs 1 Rood 10ST 911850119.4 R/W1
+  C01012  [Spuitgiet         ]      -  Halsbandnrs 2 Rood 10ST 911850120.5 R/W2
+  C01013  [Spuitgiet         ]      -  Halsbandnrs 3 Rood 10ST 911850121.6 R/W3
+  C01014  [Spuitgiet         ]      -  Halsbandnrs 4 Rood 10ST 911850122.0 R/W4
+  C01015  [Spuitgiet         ]      -  Halsbandnrs 5 Rood 10ST 911850123.1 R/W5
+  C01016  [Spuitgiet         ]      -  Halsbandnrs 6 Rood 10ST 911850124.2 R/W6
+  C01017  [Spuitgiet         ]      -  Halsbandnrs 7 Rood 10ST 911850125.3 R/W7
+  C01018  [Spuitgiet         ]      -  Halsbandnrs 8 Rood 10ST 911850126.4 R/W8
+  C01019  [Spuitgiet         ]      -  Halsbandnrs 9 Rood 10ST 911850127.5 R/W9
+  C01021  [Spuitgiet         ]      -  CRS Schuifnr Set CRS I R/W 1-70 L+R Ass
+  C03051  [Spuitgiet         ]      -  Nekplaatje bedrukt per stuk Wit
+  C04001  [Spuitgiet         ]      -  Speen 04kruisgat Zwart
+  C04888  [Spuitgiet         ]      -  Gewicht Halsband, 500 GR, D60 Blauw
+  C99541  [Spuitgiet         ]     3g  Selectie Plaat 01 Wit
+
+── D ── (3 artikelen)
+  D01978  [Spuitgiet         ]   183g  Rubber Seal 01 Zwart
+  D06189  [Inkoop            ]   442g  Melkschort 05 Kaki
+  D06719  [Inkoop            ]      -  Melkschort 03 Kaki
+
+── F ── (12 artikelen)
+  F01994  [Inkoop            ]      -  Calf coat-Premium XL- Zwart
+  F02692  [Inkoop            ]  1619g  Koedek Premium Luxe 100 x 160cm
+  F04071  [Spuitgiet         ]      -  Calf feeding bucket 01 Blauw
+  F04147  [Spuitgiet         ]      -  Speen M01-rond gat Wit
+  F04148  [Spuitgiet         ]      -  Speen M02-rond gat Rood
+  F04156  [Spuitgiet         ]      -  Terugslagklepje c speenemmer Geel
+  F04789  [Inkoop            ]      -  Speen M03-honingkleur
+  F04790  [Inkoop            ]      -  Speen M04-honingkleur
+  F04973  [Inkoop            ]      -  Teat M01 Wit
+  F04974  [Inkoop            ]    27g  Teat M02 Rood
+  F06102  [Spuitgiet         ]    42g  Anti-Drinker Donkergroen
+  F06103  [Spuitgiet         ]    53g  Anti-Drinker Geel
+
+── G ── (3 artikelen)
+  G01799  [Atelier (webbing) ]      -  Halsbandschalmgesp 30 mm 28mmC091Blauw
+  G07100  [Spuitgiet         ]      -  ABS Helmschaal Maat 3 Zwart
+  G07635  [Spuitgiet         ]      -  Helmschaal Mini Zwart
+
+── H ── (37 artikelen)
+  H01001  [Spuitgiet         ]      -  Handle for pusher / shovel Zwart
+  H01009  [Spuitgiet         ]      -  Silage / manure pusher S Blauw
+  H01011  [Spuitgiet         ]      -  Silage / manure pusher L Blauw
+  H01014  [Spuitgiet         ]      -  Silage / manure pusher L cornered Zwart
+  H01039  [Spuitgiet         ]      -  Slurry scraper 01 glasfiber stick Blauw
+  H01631  [Spuitgiet         ]      -  Sneeuw-graan schep 360 mmhouten stl Rood
+  H01676  [Spuitgiet         ]      -  Silage / Manure Pusher Zwart
+  H01677  [Spuitgiet         ]   467g  Stick for silage / manure pusher Zwart
+  H01698  [Spuitgiet         ]      -  Slurry scraper 01 aluminium stick Blauw
+  H01749  [Spuitgiet         ]    98g  Manure scrpr trian plastic threadeBlauw
+  H01750  [Spuitgiet         ]      -  Manure scraper MS35 Groen
+  H01905  [Spuitgiet         ]      -  Snowgrainshovel360mmAlu edgedhandleZwart
+  H01907  [Spuitgiet         ]      -  Snow-Grain shovel 360 mm, handle Blauw
+  H01908  [Spuitgiet         ]   604g  Snow-Grain shovel 480 mm, handle Zwart
+  H02211  [Inkoop            ]      -  Storage bin 50L Wit
+  H02212  [Inkoop            ]      -  Storage bin 65L Wit
+  H02213  [Inkoop            ]      -  Storage bin 75L Wit
+  H02214  [Inkoop            ]      -  Storage bin 100L Wit
+  H02215  [Inkoop            ]      -  Storage bin 120L Wit
+  H02216  [Inkoop            ]      -  Lid for storage bin 50/65L Wit
+  H02217  [Inkoop            ]      -  Lid for storage bin 75L Wit
+  H02218  [Inkoop            ]      -  Lid for storage bin 100/120L Wit
+  H02219  [Spuitgiet         ]      -  Flex bucket 12L Antraciet
+  H02220  [Spuitgiet         ]      -  Flex bucket 18L Antraciet
+  H02221  [Spuitgiet         ]      -  Flex bucket 25L Antraciet
+  H05801  [Spuitgiet         ]      -  Transparante maatbeker 01 Transparant
+  H05802  [Spuitgiet         ]      -  Transparante maatbeker 02 Transparant
+  H05803  [Spuitgiet         ]      -  Transparante maatbeker 03 Transparant
+  H07000  [Inkoop            ]      -  Ratelband rubber hvat 50mm CMU 5000 Kg B
+  H07005  [Inkoop            ]  2605g  Ratelband rubber hvat 50mm CMU 4000 Kg B
+  H07020  [Inkoop            ]      -  Hijsband 1 ton Paars
+  H07060  [Inkoop            ]      -  C 30 mm 1 ton Paars
+  H07065  [Inkoop            ]      -  Rondstrop 60 mm 2 ton Groen
+  H07080  [Inkoop            ]      -  Rondstrop 150 mm 5 ton Rood
+  H07149  [Spuitgiet         ]     8g  Nekplaatje 01 onbedrukt per stuk Geel
+  H07164  [Spuitgiet         ]     9g  Passant 03-40 mm Blanco
+  H99991  [Inkoop            ]      -  Weegschaal Model 03
+
+── K ── (11 artikelen)
+  K01508  [Inkoop            ]      -  Clamping Plate 02
+  K01515  [Inkoop            ]      -  Buckle 40x3.0mm ZP
+  K01545  [Inkoop            ]      -  Thorn Buckle 30mm
+  K01575  [Inkoop            ]    50g  Clamping Plate 02-Kit
+  K01579  [Spuitgiet         ]    79g  Clamping Plate 02-3D 200x55 Paars
+  K01592  [Spuitgiet         ]     5g  Ring 01 Blanco
+  K01863  [Inkoop            ]    12g  Simple buckle welded 40 x 4 mm
+  K03870  [Inkoop            ]      -  D-ring gelast 70 x 10 mm
+  K04968  [Inkoop            ]      -  Snap with Ring
+  K06948  [Inkoop            ]      -  Gewicht voor D50gat
+  K06949  [Inkoop            ]      -  Weight D60 60x20
+
+── L ── (6 artikelen)
+  L01001  [Spuitgiet         ]      -  Kentekenplaath klik autoreclamerndZwart
+  L01003  [Spuitgiet         ]      -  Kentekenplh klik 340x210 reclamernd Zwar
+  L01004  [Spuitgiet         ]      -  Kentekenplh klik 210x143 reclamernd Zwar
+  L02001  [Spuitgiet         ]      -  Trekhaakdop Wit
+  L99402  [Spuitgiet         ]      -  Klem kentekenplaathouder kort-2ST Zwa
+  L99403  [Spuitgiet         ]      -  Klem kentekenplaathouder lang-2ST Zwa
+
+── M ── (5 artikelen)
+  M01005  [Spuitgiet         ]      -  Uitvulplaatje 50x50x7mm-96 st.-Grijs
+  M03902  [Spuitgiet         ]      -  Beschermhuls 77,5 x 48 mm Oranje
+  M99422  [Spuitgiet         ]      -  Isolator 01 Blanco
+  M99528  [Spuitgiet         ]      -  Washer 01 Grijs
+  M99533  [Spuitgiet         ]      -  Sanding block 01 Oranje
+
+── N ── (30 artikelen)
+  N01200  [Spuitgiet         ]      -  Brilglaskopieerplaatje 1400 st-Oranje
+  N02001  [Inkoop            ]      -  Toolbox doos "Thank you"
+  N02002  [Inkoop            ]      -  Custom print399899 toolbox 1color-1 side
+  N02003  [Inkoop            ]      -  Cust print 399993 calf coat prem L-XL 1C
+  N02004  [Inkoop            ]      -  Custom print 399981calfcoat stnd 1 color
+  N02005  [Inkoop            ]      -  Customprint Lincense plateholders 1color
+  N02006  [Inkoop            ]      -  Custom printing Milk aprons 1 color-
+  N02007  [Inkoop            ]      -  Custom print Tow bar cap 1 kleur-2zijden
+  N02008  [Inkoop            ]      -  Custom print Feeding bowl 1 kleur-1zijde
+  N02009  [Inkoop            ]      -  Custom printing Ankle strap 1 kleur-
+  N02010  [Inkoop            ]      -  Custom Printing Planklegger 2 kleuren-
+  N02011  [Inkoop            ]      -  Custom printing Feed Scoop 1kleur1 zijde
+  N02012  [Inkoop            ]      -  Custom printing Collar 1 color-
+  N02013  [Inkoop            ]      -  Cust print 399092 bucket 15L 1C1S
+  N02014  [Inkoop            ]      -  Custom print 399695 bucket 12L HD 1C1S
+  N02015  [Inkoop            ]      -  Cust print 399970 calf feeding buck 1C1S
+  N02016  [Inkoop            ]      -  Cust print 399913 melkemmer 30L 1k 1z
+  N02017  [Inkoop            ]      -  Custom print 399037 calf coat XS 1 color
+  N02018  [Inkoop            ]      -  Custom Print106003 Kruiwgn 1color2 sides
+  N02019  [Inkoop            ]      -  Custom printing 399925 bucket 22L 1K2Z
+  N02020  [Inkoop            ]      -  Custom print dosing cups2kleuren-1 zijde
+  N02202  [Inkoop            ]      -  AKROH Catalogus 2021
+  N02203  [Inkoop            ]      -  AKROH broch Product developm&inject mou
+  N02204  [Inkoop            ]      -  AKROH brochure Custom Made
+  N02205  [Inkoop            ]      -  AKROH brochure Automotive
+  N02206  [Spuitgiet         ]      -  Kleurenwaaier standard colors
+  N02401  [Inkoop            ]      -  Custom printing 399920 bucket 12L 3C1S
+  N02576  [Inkoop            ]      -  Custom printing 3 colors
+  N03001  [Spuitgiet         ]      -  Face mask spacer 01 Transparant
+  N98999  [Inkoop            ]   130g  Diversen
+
+── V ── (323 artikelen)
+  V01047  [Atelier (webbing) ]    60g  Safety Rope 01 Zwart
+  V01053  [Spuitgiet         ]    47g  Hopper flow switch body 01 Zwart
+  V01057  [Spuitgiet         ]      -  Buffer Zwart
+  V01068  [Spuitgiet         ]    82g  Hose Bracket 01 Grijs
+  V01073  [Spuitgiet         ]      -  Housing magnets 01 Zwart
+  V01101  [Spuitgiet         ]      -  Isolation 01 Zwart
+  V01102  [Spuitgiet         ]      -  Bearing cover 29 Grijs
+  V01103  [Spuitgiet         ]      -  Plate sensor locking Zwart
+  V01104  [Spuitgiet         ]      -  Washer buffer Zwart
+  V01118  [Spuitgiet         ]      -  Cap 01 Zwart
+  V01128  [Spuitgiet         ]      -  Wheel 05 Zwart
+  V01137  [Spuitgiet         ]      -  Drain 02 Zwart
+  V01140  [Spuitgiet         ]      -  Cable grommet Type A-Zwart
+  V01141  [Spuitgiet         ]      -  Button 01 Zwart
+  V01142  [Spuitgiet         ]      -  Rod 01 Zwart
+  V01157  [Spuitgiet         ]      -  Seal set for installed base Zwart
+  V01166  [Spuitgiet         ]    34g  End Support Zwart
+  V01243  [Spuitgiet         ]      -  Wall 01 Wit
+  V01244  [Spuitgiet         ]      -  Calm 01 197Rood
+  V01594  [Spuitgiet         ]   118g  Ring 02 Zwart
+  V01595  [Spuitgiet         ]    13g  Ring 03 Zwart
+  V01596  [Spuitgiet         ]    22g  Ring 04 Zwart
+  V01597  [Spuitgiet         ]    19g  Ring 05 Zwart
+  V01598  [Spuitgiet         ]    74g  Block 01 Zwart
+  V01599  [Spuitgiet         ]    78g  Ring 06 Zwart
+  V01601  [Spuitgiet         ]    10g  Cover 17 Zwart
+  V01602  [Spuitgiet         ]    29g  Rubber strip 01 Zwart
+  V01673  [Spuitgiet         ]   500g  Charger Rod 01 Zwart
+  V01815  [Atelier (webbing) ]   162g  Set HB Lely logo 10 (zwart/rood) 1.50mtr
+  V01816  [Atelier (webbing) ]      -  HB Lely B5831:B5848 10st 9.1185.0458.6
+  V04001  [Inkoop            ]      -  HC Auto Footbath-Standard UK Box
+  V04002  [Inkoop            ]      -  Gal Interclamp 131-C42
+  V04003  [Inkoop            ]      -  Milking System Analyser-PT-VI-Kit
+  V04004  [Inkoop            ]      -  Silicon milk tube, color: green
+  V04005  [Inkoop            ]      -  Rotary platform spray robot
+  V04006  [Inkoop            ]      -  CowScout tag neck I 134kHz-B+433MHz10pcs
+  V04007  [Inkoop            ]      -  Plug-in Terminal Block FK-MC 05/8-ST-25
+  V04008  [Inkoop            ]      -  Reversing Contactor/LC2-D12P7; 230V
+  V04009  [Inkoop            ]      -  Draw Spring/d= 320 Dm= 2220 Lo= 1490 SSt
+  V04010  [Inkoop            ]      -  Gasket Ring/227 X 240 X 254 X14
+  V04011  [Inkoop            ]      -  Gasket Ring/D1in Tri-Clamp Sil
+  V04012  [Inkoop            ]      -  Valve Gasket/40
+  V04013  [Inkoop            ]      -  Valve Gasket/65
+  V04014  [Inkoop            ]      -  Belt Pulley, compl./Spa1T140x3x28PN
+  V04015  [Inkoop            ]      -  Belt Pulley, compl./Spa1T132x2x28PN
+  V04016  [Inkoop            ]      -  Belt Pulley, compl./Spa1T95x2x28PN
+  V04017  [Inkoop            ]      -  V Belt Pulley, compl./Spa1T140x3x38PN
+  V04018  [Inkoop            ]      -  Belt Pulley, compl./Spa1T160x3x30PN
+  V04019  [Inkoop            ]      -  Belt Pulley, compl./Spa1T112x2x24PN
+  V04020  [Inkoop            ]      -  Gasket D2in Tri-Clamp Rub Buna
+  V04021  [Inkoop            ]      -  Hose Connection/D12x75 M30x1,5
+  V04022  [Inkoop            ]      -  Rinsing Head, compl./Sanitary Trap
+  V04023  [Inkoop            ]      -  Pressure Spring/d= 100Dm= 800Lo=590 SSt
+  V04024  [Inkoop            ]      -  Frame/Envistar Steuerung
+  V04025  [Inkoop            ]      -  Solenoid Valve/2 way 230V with varistor
+  V04026  [Inkoop            ]      -  Autom Pipeline Washer compl./SineThermE
+  V04027  [Inkoop            ]      -  Heating Element/400V 6,0KW (2X3,0KW)
+  V04028  [Inkoop            ]      -  Circuit Board/Envistar Niveau
+  V04029  [Inkoop            ]      -  Circuit Board/2 !AZ:F!
+  V04030  [Inkoop            ]      -  Circuit Board/Cpu-Turbostar
+  V04031  [Inkoop            ]      -  ServKitWashersC/C12monBackflush 2-Way V
+  V04032  [Inkoop            ]      -  Service Kit-Washers C/Cups 59-62mm
+  V04033  [Inkoop            ]      -  Service Kit-Washers C/Plates 54-62mm
+  V04034  [Inkoop            ]      -  ServKitWashersC/Cvar Circulation 3-WayV
+  V04035  [Inkoop            ]      -  Serv Kit-Washers C/Cvar Circomat Gate Va
+  V04036  [Inkoop            ]      -  Service Kit-Milking Cluster-P/o ShutOff
+  V04037  [Inkoop            ]      -  Bottom Part/IQ Apollo
+  V04038  [Inkoop            ]      -  Kit Cntrl Springs/IQ(10x 7025-1821-010)
+  V04039  [Inkoop            ]      -  Guiding Claw, compl./Apollo
+  V04040  [Inkoop            ]      -  Outlet Connection/IQ 16
+  V04041  [Inkoop            ]      -  Outlet Connection/IQ 16 Backflush
+  V04042  [Inkoop            ]      -  Kit Balls/IQ only sand bedding pk of 4
+  V04043  [Inkoop            ]      -  Service Kit-Milking Cluster-C/o ShutOff
+  V04044  [Inkoop            ]      -  Diaphragm/23,5x9,25 TopFlow
+  V04045  [Inkoop            ]      -  Valve Body/TopFlow
+  V04046  [Inkoop            ]      -  Angle ID14xID14x90Deg Sil
+  V04047  [Inkoop            ]      -  Ring Clamping/39,5x3
+  V04048  [Inkoop            ]      -  Inner Sleeve/F.Sheep
+  V04049  [Inkoop            ]      -  Outer Sleeve/Goats-Sheep
+  V04050  [Inkoop            ]      -  ValveHous TopFlow GoatMilker/f Valvebody
+  V04051  [Inkoop            ]      -  FloatSwitch compl/switch contact dist110
+  V04052  [Inkoop            ]      -  Drain Valve compl/ID20Xod24dia w.spring
+  V04053  [Inkoop            ]      -  Automatic Drain Valve/Mil-Pre-Lin
+  V04054  [Inkoop            ]      -  Electronic Control Unit/60Hz
+  V04055  [Inkoop            ]      -  Electr Control Unit/Milk pump 4 EL 230V
+  V04056  [Inkoop            ]      -  Serv Kit-Milk Handl-C/(C) var. Non-Retu
+  V04057  [Inkoop            ]      -  Serv Kit-Milk Handl-C/(C) var.M.Receive
+  V04058  [Inkoop            ]      -  Serv Kit-Milk Handl-C/(C) var.M.Receive
+  V04059  [Inkoop            ]      -  Service Kit-Milk Handling-P/1,5in
+  V04060  [Inkoop            ]      -  Serv Kit-Milk Handl-C/(C)var.M.Receiver
+  V04061  [Inkoop            ]      -  Serv Kit-Milk Handl-C/(C)var. M.Receive
+  V04062  [Inkoop            ]      -  Control Panel/DM-DT GateControl
+  V04063  [Inkoop            ]      -  Printed Circuit Board compl./ Cable: 6m
+  V04064  [Inkoop            ]      -  PrintedCircBoard DM-DT Panel GateCont
+  V04065  [Inkoop            ]      -  Gear Motor, compl./DeMatron
+  V04066  [Inkoop            ]      -  Sensor, cpl./50T
+  V04067  [Inkoop            ]      -  Limit Switch compl./DeMax50 NO 30V DC 1A
+  V04068  [Inkoop            ]      -  Serv Kit-Vacm C/(C) var Rps Wick OilerSp
+  V04069  [Inkoop            ]      -  Service Kit-VacuumP/(P)varOiler 2x & 3x
+  V04070  [Inkoop            ]      -  Cover/AutoPuls-StimoPuls
+  V04071  [Inkoop            ]      -  Valve Solenoid/24V Apex 2
+  V04072  [Inkoop            ]      -  Slide, compl./Quadrofix
+  V04073  [Inkoop            ]      -  Slide, compl./ Tube 1200
+  V04074  [Inkoop            ]      -  Service Kit-Pulsation C/AutoPuls Apex
+  V04076  [Inkoop            ]      -  Kit Seals/f.Pulsator (20x7051-2479-040)
+  V04077  [Inkoop            ]      -  Piston, compl./OD52,5X58
+  V04078  [Inkoop            ]      -  Piston, compl./OD69,9x102
+  V04079  [Inkoop            ]      -  Thermostat/55Deg hydr
+  V04080  [Inkoop            ]      -  Sprocket Wheel/28 Cowmander
+  V04081  [Inkoop            ]      -  Pulley angle/740
+  V04082  [Inkoop            ]      -  Kit Parts/640 9-11m chain adaptor
+  V04083  [Inkoop            ]      -  Fuse Strip Feed/Csa
+  V04084  [Inkoop            ]      -  Transceiver Card/VC3 ISO 4IO Dsp
+  V04085  [Inkoop            ]      -  Sealing Sleeve/S 21 Sealing Sleeve/S 21
+  V04086  [Inkoop            ]      -  Kit Accessories/S21
+  V04087  [Inkoop            ]      -  Service Kit-Milk Management-C/o KickOff
+  V04088  [Inkoop            ]      -  Fuse Strip/Dpnet
+  V04089  [Inkoop            ]      -  Circuit Board/Dpnet Stand by 2
+  V04090  [Inkoop            ]      -  Circuit Board/ B
+  V04091  [Inkoop            ]      -  Circuit Board/O 88
+  V04092  [Inkoop            ]      -  Circuit Board/ A
+  V04093  [Inkoop            ]      -  Circuit Board/Dms 21 Gateway
+  V04094  [Inkoop            ]      -  Damper/D=200, double bellow 8x2
+  V04095  [Inkoop            ]      -  Diaphragm Inline Milk Valve
+  V04096  [Inkoop            ]      -  Vacuum Valve/in-Line Shut Off
+  V04097  [Inkoop            ]      -  Filter Element/High Pressure
+  V04098  [Inkoop            ]      -  Apollo-Teat Dip-Manifold IQ/IQ Milker
+  V04099  [Inkoop            ]      -  Apollo-Safety Valve-Retrofit/S
+  V04101  [Inkoop            ]      -  Serv Kit-Vacm C/(C) Commander 5K-NewC-Cl
+  V04102  [Inkoop            ]      -  Serv Kit-Apo-C/(C) var. Manifold Gasket
+  V04103  [Inkoop            ]      -  Service Kit-Apollo C/S
+  V04104  [Inkoop            ]      -  Service Kit-Apollo P/(P) var. Apollo Msv
+  V04105  [Inkoop            ]      -  2017 (1 1/2") ElecPumpBearing&Housg Asse
+  V04106  [Inkoop            ]      -  Pump Steady Bearing 38.1mm (1.1/2") Shaf
+  V04107  [Inkoop            ]      -  Rubber Bearing (Blue)
+  V04108  [Inkoop            ]      -  GP75-Submersible Pump
+  V04109  [Inkoop            ]      -  GP11 Submersible Pump
+  V04110  [Inkoop            ]      -  Submersible Pump-GP15
+  V04111  [Inkoop            ]      -  GP185-Submersible Pump
+  V04112  [Inkoop            ]      -  DK75 Submersible Mixer 3-Blades Propelle
+  V04113  [Inkoop            ]      -  Eys Tkr-15 L (24V)
+  V04114  [Inkoop            ]      -  SP600 Separator
+  V04115  [Inkoop            ]      -  SP600HD Screen (1mm EA:16,5mm)
+  V04116  [Inkoop            ]      -  Mechanical Seal Emg1/45-G60
+  V04117  [Inkoop            ]      -  SP600HD Auger
+  V04118  [Inkoop            ]      -  Seal 125x150x12 mm
+  V04119  [Inkoop            ]      -  Long Rail Castermid
+  V04120  [Inkoop            ]      -  Guide Rail Insert
+  V04121  [Inkoop            ]      -  HD Arbour Group
+  V04122  [Inkoop            ]      -  Control Panel For SP600/SP800
+  V04123  [Inkoop            ]      -  1-Click-calf teat (middle) Red cross cut
+  V04124  [Inkoop            ]      -  1-Click-calf teat (soft) brown cross cut
+  V04125  [Inkoop            ]      -  Holding bracket galvanized metal
+  V04126  [Inkoop            ]      -  1-ClickValveWhite nonreturnflap&strainer
+  V04127  [Inkoop            ]      -  Twoflange piston gate valveOring gaskets
+  V04128  [Inkoop            ]      -  CowScout Receiver VP4102 Uhf 433/922 MHz
+  V04129  [Inkoop            ]      -  TrnscivrCrd VC4/3 SF2 ISO Fdx 3I/O 6 Pr.
+  V04130  [Inkoop            ]      -  Circuit Board Cpo-SineTherm
+  V04131  [Inkoop            ]      -  Front Panel Control System Metatron S21
+  V04132  [Inkoop            ]      -  Circuit Board DM-DT Control Board
+  V04133  [Inkoop            ]      -  Squeezevalve f5/8into3/4in tube w pu Air
+  V04134  [Inkoop            ]      -  Draining Device D40/38,1(1,5in)
+  V04135  [Inkoop            ]      -  Inlet Piece 0
+  V04136  [Inkoop            ]      -  Kit Spare Parts dosing pump 150ml/min
+  V04137  [Inkoop            ]      -  Kit Teat Cup Sight Glass f. ClassicPro (
+  V04138  [Inkoop            ]      -  Draining Device D50/52
+  V04139  [Inkoop            ]      -  Pump Impeller, compl. 1,1kW 50Hz Pla CW
+  V04140  [Inkoop            ]      -  Pump Impeller 1,5kW 50Hz SSt wel CW
+  V04141  [Inkoop            ]      -  Dosing pump, compl. 230V-AC 150ml/min
+  V04142  [Inkoop            ]      -  Servi Kit-Milk Handl (C)var. Milk Pump
+  V04143  [Inkoop            ]      -  Oli Controlling Valve Rps drip oiling
+  V04144  [Inkoop            ]      -  Service Kit-Vacuum (C) var. Oiler 2x &3x
+  V04145  [Inkoop            ]      -  Serv KitWshrs P12mon DosingPump 150ml/m
+  V04146  [Inkoop            ]      -  Serv Kit-Milk ManagmntC var Apex Contr
+  V04147  [Inkoop            ]      -  Brushing MilkSwivel2IN2 Selflubricating2
+  V04148  [Inkoop            ]      -  Control Panel Vod ProTect Acs-AP-S
+  V04149  [Inkoop            ]      -  Electe Contr Unit Melkzeug Spuelen (Mzs)
+  V04150  [Inkoop            ]      -  Apollo-Hose Teat Dip 2.5mm X 185mm (100)
+  V04151  [Inkoop            ]      -  Dispenser Unitcmpl P1200 2Pump1200ml/min
+  V04152  [Inkoop            ]      -  Vacuum Control Valve COmmAnder 5K
+  V04153  [Inkoop            ]      -  Ball D11,113(7/16in) sand bedding SSt
+  V04154  [Inkoop            ]      -  Rotating Body, compl.
+  V04155  [Inkoop            ]      -  Serv Kit-Vacm Cvar MajorRebuild Rps1500+
+  V04156  [Inkoop            ]      -  Easy Mate driving fence 11 m
+  V04157  [Inkoop            ]      -  Easy Mate driving fence 12 m
+  V04158  [Inkoop            ]      -  Submersible pump-DP75(7,5KW)
+  V04159  [Inkoop            ]      -  DP55/75/110 Housing Outlet
+  V04160  [Inkoop            ]      -  DP150 submersible pump
+  V04161  [Inkoop            ]      -  DP150/185 Housing outlet
+  V04162  [Inkoop            ]      -  Submersible pump-DP185(18,5KW)
+  V05048  [Spuitgiet         ]      -  Main body for dump line valve Blanco
+  V05056  [Spuitgiet         ]      -  Lid for double diaphragm Blanco
+  V05062  [Spuitgiet         ]   155g  Solenoid cover for milk meter Rood
+  V05082  [Spuitgiet         ]      -  Plunger valve for milk meter Blanco
+  V05110  [Spuitgiet         ]      -  Dove tail bracket for milk meter Rood
+  V05111  [Spuitgiet         ]      -  Dove tail bracket cover Rood
+  V05112  [Spuitgiet         ]   156g  Main housing for milk meter Blanco
+  V05113  [Spuitgiet         ]      -  Base for milk meter diversion valveBlanc
+  V05123  [Spuitgiet         ]   111g  Chamber lid for milk meter Blanco
+  V05124  [Spuitgiet         ]   113g  Diversion valve body for milkmeterBlanc
+  V05125  [Spuitgiet         ]      -  End cap for dump line valve Blanco
+  V05129  [Spuitgiet         ]      -  Spacer cone for diversion valve Blanco
+  V05208  [Spuitgiet         ]      -  Milk meter sampl disk with cover tail Ro
+  V05210  [Spuitgiet         ]      -  Tri clamp moulding Rood
+  V05250  [Spuitgiet         ]     1g  Probe cover for milk meter Blanco
+  V05775  [Spuitgiet         ]      -  Milk Defuser 01 Blanco
+  V05783  [Spuitgiet         ]   113g  Jetter 02 Zwart
+  V06060  [Spuitgiet         ]    92g  Isolation Plate 02 without lip-Black
+  V06180  [Spuitgiet         ]      -  Locking Block 01 752 Rev.A Zwart
+  V06181  [Spuitgiet         ]      -  Bed Shim Toothed Zwart
+  V06182  [Spuitgiet         ]      -  Bed Shim Ridge 141 Zwart
+  V06183  [Spuitgiet         ]      -  Shim 0-5 mm 125 Zwart
+  V06184  [Spuitgiet         ]      -  Shim 6-11 mm 125 Zwart
+  V06185  [Spuitgiet         ]      -  Shim 12-17 mm 125 Zwart
+  V06186  [Spuitgiet         ]      -  Shim 18-23 mm 125 Zwart
+  V06187  [Spuitgiet         ]      -  Shim 24-29 mm 125 Zwart
+  V06537  [Spuitgiet         ]      -  Isolation Plate 01 Zwart
+  V07127  [Spuitgiet         ]      -  Zool Maat Mstraal-Transparant
+  V07245  [Spuitgiet         ]      -  Zool-platte variant Maat L-Transparant
+  V08132  [Spuitgiet         ]      -  PTO Guard ISO8759 Model 02 Geel
+  V08300  [Spuitgiet         ]      -  Afdekplaatzuidberg Logo Geel
+  V08393  [Spuitgiet         ]      -  PTO Guard ISO8759 Model 01 Geel
+  V08394  [Spuitgiet         ]    42g  PTO Shaft Cover Model 01 Zwart
+  V09143  [Spuitgiet         ]      -  Art.014-Verloop 90 gr. Zwart
+  V09144  [Spuitgiet         ]      -  Art.015-Aansluitdeel 120 mm Zwart
+  V09206  [Spuitgiet         ]      -  Art.017 Zwart
+  V09207  [Spuitgiet         ]      -  Art.018 Zwart
+  V09208  [Spuitgiet         ]      -  Art.019 Zwart
+  V09238  [Spuitgiet         ]      -  Art.024 Zwart
+  V10179  [Spuitgiet         ]      -  Sleeve 13-635 mm Zwart
+  V10203  [Spuitgiet         ]      -  Handyflow3 teat cup Transparant
+  V10538  [Spuitgiet         ]      -  Sleeve 01-76mm Zwart
+  V10544  [Spuitgiet         ]      -  Sleeve 02-75mm Zwart
+  V10550  [Spuitgiet         ]      -  Sleeve 03-50mm Zwart
+  V10551  [Spuitgiet         ]      -  Sleeve 04-2" Zwart
+  V10553  [Spuitgiet         ]      -  Sleeve 05-76/80mm Zwart
+  V10555  [Spuitgiet         ]      -  Sleeve 06-76-93mm Zwart
+  V10571  [Spuitgiet         ]      -  Sleeve 07-38mm Zwart
+  V10632  [Spuitgiet         ]      -  Sleeve 09-30 mm-1 1/4" 90° Zwart
+  V10633  [Spuitgiet         ]      -  Sleeve 10-38 mm/50 mm Zwart
+  V10638  [Spuitgiet         ]      -  Coupling 01 Blanco
+  V10639  [Spuitgiet         ]    64g  Coupling 02 Blanco
+  V10642  [Spuitgiet         ]      -  Sleeve 11-51 mm Zwart
+  V10657  [Spuitgiet         ]    86g  Manifold 01 Zwart
+  V10658  [Spuitgiet         ]      -  Pin 01 Zwart
+  V10659  [Spuitgiet         ]      -  Box 01 Zwart
+  V10660  [Spuitgiet         ]    56g  Plate 04 Zwart
+  V10661  [Spuitgiet         ]    20g  Plate 05 Zwart
+  V10662  [Spuitgiet         ]    16g  Plate 06 Zwart
+  V10665  [Spuitgiet         ]      -  Sleeve 12-90 mm Zwart
+  V10672  [Spuitgiet         ]      -  Sensor 01 Wit
+  V11239  [Spuitgiet         ]      -  Goat Tag Antraciet
+  V11240  [Spuitgiet         ]      -  Goat Tag Strap Blauw
+  V11428  [Spuitgiet         ]      -  Transponder Holder 05 Paars
+  V11648  [Spuitgiet         ]    50g  Transponder Holder 06 Blauw
+  V12335  [Spuitgiet         ]    70g  Chainring 1 Hole 36-20008 Zwart
+  V12336  [Spuitgiet         ]    99g  Bearing CV 5/35 04-20318 Blanco
+  V12337  [Spuitgiet         ]   107g  Bearing CV 4/21 Serie 04-20328 Blanco
+  V12338  [Spuitgiet         ]      -  Machine Cone Zwart
+  V13368  [Spuitgiet         ]   285g  Transport Support 01-310x180x44 01Zwart
+  V13369  [Spuitgiet         ]   305g  Transport Support 02-290x185x44 Zwart
+  V13417  [Spuitgiet         ]   372g  Transport Support03 430x190x42mm-Zwart
+  V13418  [Spuitgiet         ]    78g  Clamping Plate 01-3D 200x50 Paars
+  V14426  [Spuitgiet         ]    16g  Cover 01 Zwart
+  V14432  [Spuitgiet         ]     1g  DIN Rail Clip 01 Zwart
+  V14655  [Spuitgiet         ]      -  Brt24 Box Wit
+  V14656  [Spuitgiet         ]     0g  Brt 35-Plafondsensor Cap-Wit
+  V15222  [Spuitgiet         ]      -  Connector clip single Zwart
+  V15535  [Spuitgiet         ]    51g  Clip 01 Zwart
+  V16668  [Spuitgiet         ]      -  Bush 01 Blanco
+  V16744  [Spuitgiet         ]      -  Renault Master R Logo Zwart
+  V16745  [Spuitgiet         ]      -  Hoofdstelhanger hoefijzer+jashk Antracit
+  V17751  [Spuitgiet         ]      -  Button insulator Q 50 st. in zak-Zwart
+  V17752  [Spuitgiet         ]    14g  Clamp 01 Zwart
+  V17753  [Spuitgiet         ]   141g  Cover 18 Zwart
+  V17754  [Spuitgiet         ]      -  End block ladder Zwart
+  V17755  [Spuitgiet         ]    23g  End stop handrail Zwart
+  V18054  [Spuitgiet         ]      -  Polyamidlager fürK1-150 1143000-01 Blanc
+  V18439  [Spuitgiet         ]   296g  Sliding Block 03 Blanco
+  V18960  [Spuitgiet         ]      -  Schwenklagerplatte 34322 Naturel
+  V18961  [Spuitgiet         ]      -  Polyamide Kfbehälter 3000 106276P01 nat
+  V18963  [Spuitgiet         ]      -  Polyamidelager 40mm E200 52489 Naturel
+  V18964  [Spuitgiet         ]      -  Sliding Block 01 Blanco
+  V18965  [Spuitgiet         ]   160g  Sliding Block 02 Blanco
+  V19209  [Spuitgiet         ]      -  Push to Open Slot (set A) Antraciet
+  V19211  [Spuitgiet         ]      -  Flatline Protection Zwart
+  V19212  [Spuitgiet         ]    49g  Flatline nrhouder Zwart
+  V19223  [Spuitgiet         ]      -  Knop tbv kunststof deur helder Transprnt
+  V19224  [Spuitgiet         ]      -  Kunststof deur helder Transparant
+  V19225  [Spuitgiet         ]      -  230130 Opbouw bovenkant v30 Antraciet
+  V19226  [Spuitgiet         ]      -  230130 Opbouw onderkant v9 Antraciet
+  V20227  [Spuitgiet         ]      -  Ring Zwart
+  V20229  [Spuitgiet         ]      -  Eindkap (klein) Zwart
+  V20230  [Spuitgiet         ]      -  Eindkap (groot) Wit
+  V20231  [Spuitgiet         ]      -  Behuizing Lampen Zwart
+  V21584  [Spuitgiet         ]      -  Cable adjustment tool 01 Zwart
+  V22237  [Spuitgiet         ]      -  Css Base 8Way Complete Zwart
+  V23200  [Spuitgiet         ]      -  Koppelstuk Zwart
+  V24202  [Spuitgiet         ]      -  Haspel helft 01 Zwart
+  V25204  [Spuitgiet         ]    81g  Transponder houder 08 Lichtblauw
+  V26205  [Spuitgiet         ]      -  Ventilatie dop ruiterhelm 01 2xB 2xO Zw
+  V28213  [Spuitgiet         ]      -  Sprocket AF-C364 Sprocket
+  V29220  [Spuitgiet         ]      -  Koppelstuk 2 Zwart
+  V29221  [Spuitgiet         ]    71g  Bocht Zwart
+  V30232  [Spuitgiet         ]      -  Kunststof sleutel voor IBC doppen Zwart
+  V31375  [Spuitgiet         ]      -  Transponder Holder 04-40mm Blauw
+  V32645  [Spuitgiet         ]     4g  Wrijvingsblok 01 Zwart
+  V33678  [Spuitgiet         ]   490g  Gewicht voor halsband 04 Zwart
+  V35443  [Spuitgiet         ]      -  Cover 02 Groen
+  V36737  [Spuitgiet         ]      -  Beschermkap voor stamper Blauw
+  V38967  [Spuitgiet         ]     7g  Strip M01 Blanco
+  V99376  [Spuitgiet         ]      -  Valve 01 Blanco
+  V99377  [Spuitgiet         ]      -  Valve Housing 01 Zwart
+  V99386  [Spuitgiet         ]      -  Feeding Rack Tube 01 Zwart
+  V99410  [Spuitgiet         ]      -  Breekkoppeling Beschermhuls Zwart
+  V99411  [Spuitgiet         ]      -  Pompvoet Meurs Wit
+  V99420  [Spuitgiet         ]      -  Spray nipple bushing-01 Zwart
+  V99424  [Spuitgiet         ]      -  Wheel 01 Blanco
+  V99581  [Spuitgiet         ]     7g  Roller Core 01-100 ST 30mm-Zwart
+  V99607  [Spuitgiet         ]      -  Isolator 02 Zwart
+  V99740  [Spuitgiet         ]      -  Opsluitbus Rond 22Opst Kant Rond 25 Wit
+  V99741  [Spuitgiet         ]    24g  Lagerbus Stuurstang 122037215 Naturel
+  V99742  [Spuitgiet         ]    18g  Lagerbus Hark 273442433 Naturel
+
+── Z ── (62 artikelen)
+  Z01001  [Spuitgiet         ]      -  Loft round 25 Wit
+  Z01002  [Spuitgiet         ]      -  Gb grow house xxl Transparant -virgin
+  Z01003  [Spuitgiet         ]      -  Corsica easy hanger trio Wit
+  Z01004  [Spuitgiet         ]      -  Corsica easy hanger trio-saucer Wit
+  Z01005  [Spuitgiet         ]      -  Universal saucer round 19 116terra
+  Z01006  [Spuitgiet         ]      -  Vibes fold round 16 114deepblue
+  Z01007  [Spuitgiet         ]      -  Vibes fold round 22 114deepblue
+  Z01008  [Spuitgiet         ]      -  Brussels round mini 9,5 Wit
+  Z01009  [Spuitgiet         ]      -  B. for rock 14 107ochre
+  Z01010  [Spuitgiet         ]      -  B. for original round 14 Wit
+  Z01011  [Spuitgiet         ]      -  Loft urban saucer round 21 Wit
+  Z01012  [Spuitgiet         ]      -  Universal saucer round 27 terra
+  Z01013  [Spuitgiet         ]      -  Gb grow tray saucer s leaf green
+  Z01014  [Spuitgiet         ]      -  Gb garden tray 129leafgreen
+  Z01015  [Spuitgiet         ]      -  Brussels round 30 Wit
+  Z01016  [Spuitgiet         ]      -  Gv trough long 70 Wit
+  Z01017  [Spuitgiet         ]      -  Ed chill campana30cm 11Grijs
+  Z01018  [Spuitgiet         ]      -  Easyday chill campana 30cm 157basicmix
+  Z01019  [Spuitgiet         ]      -  Barcelona xl 80 Wit
+  Z01020  [Spuitgiet         ]      -  Original bloempot 19cm 138Bruin
+  Z01021  [Spuitgiet         ]      -  Dijon wall basket 25cm Wit
+  Z01022  [Spuitgiet         ]      -  Brussels round wheels 35 Wit
+  Z01023  [Spuitgiet         ]      -  Paris balc trough set 50-saucer Wit
+  Z01024  [Spuitgiet         ]      -  Paris balkonbak 50cm set Wit
+  Z01025  [Spuitgiet         ]      -  Gv trough long 70 saucer 119livingblack
+  Z01026  [Spuitgiet         ]      -  Loft round wheels 50 Wit
+  Z01027  [Spuitgiet         ]      -  Gv rond 47 127livingconcre
+  Z01028  [Spuitgiet         ]      -  Greenville 47cm saucer Wit
+  Z01029  [Spuitgiet         ]      -  Original bloempot 46cm 138bruin
+  Z01030  [Spuitgiet         ]      -  Florus growtable lid Transparant
+  Z01031  [Spuitgiet         ]      -  Ed smile tr curve 50cm 135pebble
+  Z01032  [Spuitgiet         ]      -  Ed smile tr curve set 50cm saucerPebble
+  Z01033  [Spuitgiet         ]      -  Green basics top planter40cm-rim103taup
+  Z01034  [Spuitgiet         ]      -  Naterial round 25 Wit
+  Z01035  [Spuitgiet         ]      -  Dijon hanging basket 25cm Wit
+  Z01036  [Spuitgiet         ]      -  Vivo next long 60cm innerpot Wit
+  Z01037  [Spuitgiet         ]      -  Vivo next long 60cm Wit
+  Z01038  [Spuitgiet         ]      -  Ed smile tr curveset 50 1/2intenseblack
+  Z01040  [Spuitgiet         ]      -  Algarve cilindro wheels 58 116terra
+  Z01041  [Spuitgiet         ]      -  Gb garden xxl saucer 80 160mildterra
+  Z01042  [Spuitgiet         ]      -  Med. campana balkonbak 80cm Antraciet
+  Z01043  [Spuitgiet         ]      -  B. for soft round 35 Wit
+  Z01044  [Spuitgiet         ]      -  Toledo 30 132intenseblack
+  Z01045  [Spuitgiet         ]      -  Med. campana bloempot 45cm 116terra
+  Z01046  [Spuitgiet         ]      -  Brussels round wheels 40 Wit
+  Z01047  [Spuitgiet         ]      -  Original super balkonbak 60cm Wit
+  Z01048  [Spuitgiet         ]      -  Original super balkonbak 40cm Wit
+  Z01049  [Spuitgiet         ]      -  Original bloempot 24cm 138bruin
+  Z01051  [Spuitgiet         ]      -  Sample ed smile straight 30 168caramel
+  Z01052  [Spuitgiet         ]      -  Easyday smile straight 30cm Wit
+  Z01053  [Spuitgiet         ]      -  Smile30cm mixdsply easydy strght170mix03
+  Z01054  [Spuitgiet         ]      -  Plastic plant pot smile 30cm Antraciet
+  Z01055  [Spuitgiet         ]      -  Action grow set 39cm hood hf Transparant
+  Z01056  [Spuitgiet         ]      -  Grow house set 39cm 161eucalyptus
+  Z01057  [Spuitgiet         ]      -  Gb growpot 30 129leafgreen
+  Z01058  [Spuitgiet         ]      -  Gb saucer 14 160mildterra
+  Z01059  [Spuitgiet         ]      -  Original bloempot 55cm 138bruin
+  Z01060  [Spuitgiet         ]      -  Grow house 39 Transparant
+  Z01061  [Spuitgiet         ]      -  Loft round high 35 Wit
+  Z01062  [Spuitgiet         ]      -  Vibes fold round 30 114deepblue
+  Z01063  [Spuitgiet         ]      -  Algarve cilindro 48 116terra
+  Z01064  [Spuitgiet         ]      -  Original bloempot 35cm Bruin
