@@ -1,0 +1,19 @@
+# Regeleinden: alles als LF opslaan (voorkomt de LF/CRLF-melding in GitHub Desktop)
+* text=auto eol=lf
+
+# Windows-startbestand moet CRLF houden
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binaire bestanden: nooit aanpassen
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.db binary
+*.xlsx binary
+*.zip binary
+
+# Exports niet aanraken (Excel verwacht CRLF)
+*.csv -text
