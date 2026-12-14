@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AKROH PIM: lokale database (gebruikers, wachtwoord-hashes, wijzigingslog)
+pim.db
+*.db-journal
+*.db-wal
+*.db-shm
