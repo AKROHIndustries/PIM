@@ -138,6 +138,28 @@ python import_fotos.py pad/naar/fotos.zip
 Slaat foto's over die al gekoppeld zijn. Foto's van artikelnummers die nog
 niet in het PIM staan worden overgeslagen en aan het eind opgesomd.
 
+## Catalogusfoto's (PSD/PNG/JPG) importeren
+
+Zet de beelden uit de catalogusmap (InDesign `Links`) om naar WebP en koppel
+ze aan de producten:
+
+```
+python import_catalogus_fotos.py "T:/Catalogue/Catalogus 2026"   # stap 1: omzetten + plan, wijzigt niets
+python import_catalogus_fotos.py --uitvoeren                     # stap 2: koppelen + beeldbank-export
+```
+
+- Koppelen gaat op artikelnummer in de bestandsnaam (oud `399xxx` of nieuw `B01234`);
+  bestanden zonder nummer kun je toevoegen aan `HANDMATIG` in het script.
+- Namen volgen de AKROH-structuur: `B01081-C005A040-W001` (webbing),
+  `B02005-K504-S001` (kunststof), `D06089-P001` (inkoop). Zie `fotos_conventie.py`.
+- Effen achtergronden (ook rode hulplagen in PSD's) worden transparant;
+  sfeerfoto's en close-ups blijven ongewijzigd.
+- Rapport: `rapporten/rapport_catalogus_fotos.txt`; export voor de beeldbank:
+  `export_beeldbank/catalogus_2026/` (niet in Git).
+- Alle foto's in het PIM vrijstaand maken: `python import_catalogus_fotos.py --vrijstaand`.
+
+Vereist de extra pakketten uit `requirements.txt` (pillow, psd-tools, numpy, scipy).
+
 ## Exporteren
 
 Knop **Exporteren** rechtsboven:

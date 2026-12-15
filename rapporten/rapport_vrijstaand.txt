@@ -1,0 +1,67 @@
+AKROH PIM — Foto's vrijstaand maken
+Gegenereerd: 2026-12-15T16:24:25
+Originelen: T:\PIM Systeem\Pim Systeem\PIM\export_beeldbank\_voor_vrijstaand
+Resultaat: {'al vrijstaand': 705, 'onrustige achtergrond (sfeerfoto), niet aangepast': 18, 'vrijstaand gemaakt': 42}
+
+  B04833-W002.webp                                             onrustige achtergrond (sfeerfoto), niet aangepast
+  B04885-K603-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  B07374-T010-01-Pootband_01rolgespen_en_ketting_BRU.webp      vrijstaand gemaakt
+  B10510-T008-01-Schuifhalster_Kalf-_Oranje.webp               vrijstaand gemaakt
+  B10510-T008-02-Schuifhalster_Kalf-_Oranje.webp               vrijstaand gemaakt
+  B10510-T008-03-Schuifhalster_Kalf-_Oranje.webp               vrijstaand gemaakt
+  B10510-H001.webp                                             onrustige achtergrond (sfeerfoto), niet aangepast
+  B10512-P001.webp                                             onrustige achtergrond (sfeerfoto), niet aangepast
+  B10893-C002A040-W003.webp                                    onrustige achtergrond (sfeerfoto), niet aangepast
+  C04700-K701-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  D03198-K910-01-Liner_shell_10_Blanco.webp                    vrijstaand gemaakt
+  D04199-K903-01-Distributor_07_Zwart.webp                     vrijstaand gemaakt
+  D04199-K903-02-Distributor_07_Zwart.webp                     onrustige achtergrond (sfeerfoto), niet aangepast
+  D04940-K910-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  D06189-T007-01-Melkschort_05_Kaki.webp                       vrijstaand gemaakt
+  D06190-T005-01-Milking_tool_belt_15DonkerBlauw.webp          vrijstaand gemaakt
+  D06719-T007-01-Melkschort_03_Kaki.webp                       vrijstaand gemaakt
+  F05093-K504-02-Feeding_bowl_8_liter_Blauw.webp               vrijstaand gemaakt
+  G02134-K102-02-Vliegenemmer_12L_compl_FlyBusters_G.webp      vrijstaand gemaakt
+  G02136-02-Lokmiddel_vliegenemmer_240_gr.webp                 vrijstaand gemaakt
+  G02155-K903-S001.webp                                        vrijstaand gemaakt
+  G06315-K111-S001.webp                                        vrijstaand gemaakt
+  H01151-K504-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  H01151-S001.webp                                             onrustige achtergrond (sfeerfoto), niet aangepast
+  H03899-K001-S001.webp                                        vrijstaand gemaakt
+  H05803-K901-S001.webp                                        vrijstaand gemaakt
+  H07365-K911-S002.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  L01390-K903-01-Kentekenplhdr_klik_100X175_reclrand.webp      vrijstaand gemaakt
+  L01390-K903-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  L01391-K903-01-Kentekenplhdr_klik_145X125_reclrand.webp      vrijstaand gemaakt
+  L01392-K903-01-Kentekenplhdr_klik_210X143_reclrand.webp      vrijstaand gemaakt
+  L01395-K903-01-Kentekenplaathouder_klik_100X175_Zw.webp      vrijstaand gemaakt
+  L01396-K903-01-Kentekenplaathouder_klik_145X125_Zw.webp      vrijstaand gemaakt
+  L01396-K903-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  L01397-K903-01-Kentekenplaathouder_klik_210X143_Zw.webp      vrijstaand gemaakt
+  L01398-K903-02-Kentekenplhdr_klik_340X210_reclrand.webp      vrijstaand gemaakt
+  L01399-K903-01-Kentekenplaathouder_klik_340X210_Zw.webp      vrijstaand gemaakt
+  L01400-K903-01-Kentekenplhdr_blind_520X110_100ST_Z.webp      vrijstaand gemaakt
+  L01401-K903-01-Kentekenplhdr_bl_520X110_reclrand10.webp      vrijstaand gemaakt
+  L01408-K903-01-Kentekenplaathouder_klik_AUTO_NL_Zw.webp      vrijstaand gemaakt
+  L01408-K903-02-Kentekenplaathouder_klik_AUTO_NL_Zw.webp      vrijstaand gemaakt
+  L01408-K903-03-Kentekenplaathouder_klik_AUTO_NL_Zw.webp      vrijstaand gemaakt
+  L01408-K903-04-Kentekenplaathouder_klik_AUTO_NL_Zw.webp      vrijstaand gemaakt
+  L01408-K903-05-Kentekenplaathouder_klik_AUTO_NL_Zw.webp      vrijstaand gemaakt
+  L01409-K903-05-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-06-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-07-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-08-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-09-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-11-Kentekenplhouder_klik_auto_reclrand.webp      vrijstaand gemaakt
+  L01409-K903-13-Kentekenplhouder_klik_auto_reclrand.webp      onrustige achtergrond (sfeerfoto), niet aangepast
+  L02407-K903-01-Trekhaakdop_Zwart.webp                        vrijstaand gemaakt
+  L99402-K903-01-Klem_kentekenplaathouder_kort-2ST_Z.webp      vrijstaand gemaakt
+  L99403-K903-01-Klem_kentekenplaathouder_lang-2ST_Z.webp      vrijstaand gemaakt
+  L99404-K902-01-Blindplug_kentekenplaat_Wit.webp              vrijstaand gemaakt
+  L99404-K902-03-Blindplug_kentekenplaat_Wit.webp              onrustige achtergrond (sfeerfoto), niet aangepast
+  L99404-K902-05-Blindplug_kentekenplaat_Wit.webp              onrustige achtergrond (sfeerfoto), niet aangepast
+  M02953-K606-01-Afsthouder_schrdr_15gat_22_138br-29.webp      vrijstaand gemaakt
+  M06361-K103-S002.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+  N99897-K903-S001.webp                                        onrustige achtergrond (sfeerfoto), niet aangepast
+
+NB: G02155-K903-S001.webp daarna teruggezet naar origineel (dunne steel viel weg bij uitknippen); staat nu in NIET_VRIJSTAAND.

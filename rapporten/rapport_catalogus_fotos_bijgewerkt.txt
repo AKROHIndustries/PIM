@@ -1,0 +1,177 @@
+AKROH PIM — Catalogusfoto's hernoemd en vrijstaand gemaakt
+Gegenereerd: 2026-12-15T16:18:58
+Originelen van aangepaste foto's: T:\PIM Systeem\Pim Systeem\PIM\export_beeldbank\catalogus_2026\_voor_bijwerken
+
+  B01813-CAT01-399813A_IMG_6377.webp                           -> B01813-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B01813-CAT02-399813B_IMG_6384.webp                           -> B01813-W002.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B01813-CAT03-399813C_IMG_6407.webp                           -> B01813-W003.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B01994-CAT01-399994_IMG_9515.webp                            -> B01994-C009-W001.webp        vrijstaand gemaakt; LET OP: A-code onbekend
+  B02246-CAT01-399246.webp                                     -> B02246-C006A040-W001.webp    al vrijstaand; van bestaande foto's
+  B02773-CAT01-399773_C007_IMG_2292.webp                       -> B02773-C007-W001.webp        al vrijstaand; LET OP: A-code onbekend
+  B02828-CAT01-399828_Halsband_rolgesp_met_metalen_oog_toepassing.webp -> B02828-C003A040-W001.webp    vrijstaand gemaakt; van bestaande foto's
+  B02830-CAT01-399830_blauw_wit.webp                           -> B02830-C002A040-W001.webp    al vrijstaand; van bestaande foto's
+  B02831-CAT01-399831b.webp                                    -> B02831-C005A040-W001.webp    vrijstaand gemaakt; van bestaande foto's
+  B02834-CAT01-399834_C007_IMG_2274.webp                       -> B02834-C007-W001.webp        al vrijstaand; LET OP: A-code onbekend
+  B03580-CAT01-399580IMG_1312.webp                             -> B03580-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B04829-CAT01-399829.webp                                     -> B04829-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B04833-CAT01-399833.webp                                     -> B04833-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B04833-CAT02-399833B_IMG_6595.webp                           -> B04833-W002.webp             onrustige achtergrond (sfeerfoto), niet aangepast; LET OP: bandvariant onbekend
+  B04885-CAT01-399885B_IMG_6614.webp                           -> B04885-K603-S001.webp        onrustige achtergrond (sfeerfoto), niet aangepast; kleur herkend op foto
+  B05242-CAT01-399242.webp                                     -> B05242-C075A043-W001.webp    al vrijstaand; van bestaande foto's
+  B05442-CAT01-399442Bx.webp                                   -> B05442-K903-S002.webp        vrijstaand gemaakt; enige kleurcode
+  B05850-CAT01-399850b.webp                                    -> B05850-W001.webp             vrijstaand gemaakt; LET OP: bandvariant onbekend
+  B05850-CAT02-Toepassing_pootbandje_399850.webp               -> B05850-W002.webp             vrijstaand gemaakt; LET OP: bandvariant onbekend
+  B06704-CAT01-399704_Houder_met_gewicht.webp                  -> B06704-K504-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  B06843-CAT01-399707_399843_IMG_6523.webp                     -> B06843-P001.webp             al vrijstaand; 
+  B07126-CAT01-399126_Detail_IMG_6443.webp                     -> B07126-C061A040-W001.webp    al vrijstaand; van bestaande foto's
+  B07509-CAT01-399509_b_w.webp                                 -> B07509-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B07836-CAT01-399836.webp                                     -> B07836-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B07837-CAT01-399837.webp                                     -> B07837-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B07957-CAT01-399957_IMG.webp                                 -> B07957-C140A180-W001.webp    al vrijstaand; van bestaande foto's
+  B08766-CAT01-399766_IMG_9556.webp                            -> B08766-W001.webp             vrijstaand gemaakt; LET OP: bandvariant onbekend
+  B09699-CAT01-399699_nieuw_IMG_7305.webp                      -> B09699-C035A037-W001.webp    al vrijstaand; van bestaande foto's
+  B09718-CAT01-399718_wit.webp                                 -> B09718-C095A037-W001.webp    al vrijstaand; van bestaande foto's
+  B09738-CAT01-399738_wit.webp                                 -> B09738-C095A037-W001.webp    al vrijstaand; van bestaande foto's
+  B10063-CAT01-Rope_halter_399063.webp                         -> B10063-P001.webp             al vrijstaand; 
+  B10512-CAT01-399510_IMG_7110.webp                            -> B10512-P001.webp             onrustige achtergrond (sfeerfoto), niet aangepast; 
+  B10512-CAT02-399510_rubberen_ring.webp                       -> B10512-P002.webp             al vrijstaand; 
+  B10893-CAT01-399893_IMG_4026.webp                            -> B10893-C002A040-W003.webp    onrustige achtergrond (sfeerfoto), niet aangepast; van bestaande foto's
+  B10927-CAT01-399927show_IMG_6580.webp                        -> B10927-C002A040-W002.webp    al vrijstaand; van bestaande foto's
+  B11854-CAT01-399854.webp                                     -> B11854-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  B13040-CAT01-399040b.webp                                    -> B13040-K903-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  B13164-CAT01-399164_Belt_Keeper_03_Groen14.webp              -> B13164-K903-S001.webp        al vrijstaand; enige kleurcode
+  B13164-CAT02-399164_IMG_6559.webp                            -> B13164-K903-S002.webp        al vrijstaand; enige kleurcode
+  B13896-CAT01-399896.webp                                     -> B13896-K504-S001.webp        al vrijstaand; enige kleurcode
+  B14807-CAT01-399807_IMG_9685.webp                            -> B14807-P001.webp             vrijstaand gemaakt; 
+  B16480-CAT01-399480_D_ring.webp                              -> B16480-P001.webp             al vrijstaand; 
+  B16626-CAT01-399626_Halsband_webbing_zwart.webp              -> B16626-C030A015-W001.webp    al vrijstaand; van bestaande foto's
+  B16627-CAT01-399627_detail.webp                              -> B16627-C144A150-W001.webp    al vrijstaand; van bestaande foto's
+  C01007-CAT01-Band_met_399007.webp                            -> C01007-K110-S001.webp        al vrijstaand; enige kleurcode
+  C02023-CAT01-399023_rood.webp                                -> C02023-K902-S001.webp        al vrijstaand; van bestaande foto's
+  C03050-CAT01-399050a.webp                                    -> C03050-K103-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  C04536-CAT01-399536_gewicht_08_blauw.webp                    -> C04536-K504-S001.webp        al vrijstaand; kleur herkend op foto
+  C04700-CAT01-399700.webp                                     -> C04700-K701-S001.webp        onrustige achtergrond (sfeerfoto), niet aangepast; kleur herkend op foto
+  C04890-CAT01-399890_Gewicht.webp                             -> C04890-P001.webp             vrijstaand gemaakt; 
+  D02983-CAT01-399983_complete.webp                            -> D02983-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  D03198-CAT01-399198_Liner_Shell_10.webp                      -> D03198-K910-S001.webp        al vrijstaand; enige kleurcode
+  D04201-CAT01-399201_CLIP.webp                                -> D04201-K903-S001.webp        al vrijstaand; enige kleurcode
+  D04930-CAT01-399930_DF.webp                                  -> D04930-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  D04933-CAT01-399933.webp                                     -> D04933-K903-S001.webp        vrijstaand gemaakt; enige kleurcode
+  D04933-CAT02-399933_DF.webp                                  -> D04933-K903-S002.webp        al vrijstaand; enige kleurcode
+  D08158-CAT01-399158IMG_5599.webp                             -> D08158-P001.webp             al vrijstaand; 
+  D08161-CAT01-399161A_IMG_6875.webp                           -> D08161-P001.webp             al vrijstaand; 
+  F01993-CAT01-399993_IMG_9828.webp                            -> F01993-P001.webp             vrijstaand gemaakt; 
+  F02779-CAT01-399779_IMG_9329.webp                            -> F02779-P001.webp             vrijstaand gemaakt; 
+  F03065-CAT01-Cow_rope_sisal_399065.webp                      -> F03065-P001.webp             al vrijstaand; 
+  F03066-CAT01-Cow_rope_399066.webp                            -> F03066-P001.webp             al vrijstaand; 
+  F04248-CAT01-399248_transparant.webp                         -> F04248-K701-S001.webp        al vrijstaand; kleur herkend op foto
+  F04249-CAT01-399249_transparant.webp                         -> F04249-K901-S001.webp        al vrijstaand; enige kleurcode
+  F04970-CAT01-399970_IMG_3744.webp                            -> F04970-K701-S001.webp        al vrijstaand; kleur herkend op foto
+  F04972-CAT01-399972a_groen.webp                              -> F04972-K603-S001.webp        al vrijstaand; kleur herkend op foto
+  F04972-CAT02-399972b_groen.webp                              -> F04972-K603-S002.webp        al vrijstaand; kleur herkend op foto
+  F04972-CAT03-399972c_groen.webp                              -> F04972-K603-S003.webp        al vrijstaand; kleur herkend op foto
+  G01094-CAT01-399094_with_print.webp                          -> G01094-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  G01756-CAT01-399756_with_print.webp                          -> G01756-K504-S001.webp        al vrijstaand; kleur herkend op foto
+  G01795-CAT01-399795_with_print.webp                          -> G01795-K103-S002.webp        al vrijstaand; kleur herkend op foto
+  G01796-CAT01-399796_with_print.webp                          -> G01796-K103-S002.webp        al vrijstaand; van bestaande foto's
+  G02155-CAT01-399155.webp                                     -> G02155-K903-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  G06330-CAT01-399330.webp                                     -> G06330-K903-S001.webp        al vrijstaand; enige kleurcode
+  G06710-CAT01-399710.webp                                     -> G06710-K202-S001.webp        al vrijstaand; enige kleurcode
+  G06720-CAT01-399720.webp                                     -> G06720-K202-S001.webp        al vrijstaand; enige kleurcode
+  G06901-CAT01-399901_Beschermhuls.webp                        -> G06901-K903-S001.webp        vrijstaand gemaakt; enige kleurcode
+  G99549-CAT01-399549_IMG_9864.webp                            -> G99549-K202-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  H01151-CAT01-399151_Schroefdraad_IMG_6268.webp               -> H01151-K504-S001.webp        onrustige achtergrond (sfeerfoto), niet aangepast; kleur herkend op foto
+  H01151-CAT02-399151_Zonder_Schroefdraad_IMG_6269.webp        -> H01151-S001.webp             onrustige achtergrond (sfeerfoto), niet aangepast; LET OP: kleur onbekend
+  H01906-CAT01-399906.webp                                     -> H01906-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  H02693-CAT01-plastic_calf_bucket_399693.webp                 -> H02693-K504-S001.webp        al vrijstaand; kleur herkend op foto
+  H02925-CAT01-399925.webp                                     -> H02925-K702-S001.webp        vrijstaand gemaakt; kleur herkend op foto
+  H02928-CAT01-AKROH_399928.webp                               -> H02928-K903-S001.webp        al vrijstaand; enige kleurcode
+  H02929-CAT01-AKROH_399929.webp                               -> H02929-S001.webp             al vrijstaand; LET OP: kleur onbekend
+  H02938-CAT01-AKROH_399938_zwart.webp                         -> H02938-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  H02939-CAT01-AKROH_399939.webp                               -> H02939-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  H03171-CAT01-toolbox_lid399171.webp                          -> H03171-K702-S001.webp        al vrijstaand; kleur herkend op foto
+  H06168-CAT01-399168_DIN_45.webp                              -> H06168-K903-S001.webp        al vrijstaand; enige kleurcode
+  H06169-CAT01-399169_DIN_51.webp                              -> H06169-K903-S001.webp        al vrijstaand; enige kleurcode
+  H06170-CAT01-399170_DIN_61.webp                              -> H06170-K903-S001.webp        vrijstaand gemaakt; enige kleurcode
+  H07175-CAT01-20190813_399175_Chain_12.webp                   -> H07175-P001.webp             al vrijstaand; 
+  H07176-CAT01-20190813_399176_Chain_13.webp                   -> H07176-P001.webp             al vrijstaand; 
+  H07365-CAT01-399365_IMG_7169.webp                            -> H07365-K911-S002.webp        onrustige achtergrond (sfeerfoto), niet aangepast; enige kleurcode
+  K01856-CAT01-399856d.webp                                    -> K01856-P001.webp             vrijstaand gemaakt; 
+  K01865-CAT01-399865_Sleutelringen.webp                       -> K01865-P001.webp             vrijstaand gemaakt; 
+  K02770-CAT01-399770_IMG_9210.webp                            -> K02770-P001.webp             vrijstaand gemaakt; 
+  K02771-CAT01-399771_IMG_9211.webp                            -> K02771-P001.webp             al vrijstaand; 
+  K02772-CAT01-399772_IMG_9212.webp                            -> K02772-P001.webp             vrijstaand gemaakt; 
+  K02860-CAT01-399860c.webp                                    -> K02860-P001.webp             vrijstaand gemaakt; 
+  K03717-CAT01-399717_IMG_6569.webp                            -> K03717-P001.webp             al vrijstaand; 
+  K03861-CAT01-399861b.webp                                    -> K03861-P001.webp             vrijstaand gemaakt; 
+  K03862-CAT01-399862b.webp                                    -> K03862-P001.webp             al vrijstaand; 
+  K03867-CAT02-399867.webp                                     -> K03867-P001.webp             vrijstaand gemaakt; 
+  K03868-CAT01-399868.webp                                     -> K03868-P001.webp             vrijstaand gemaakt; 
+  K03869-CAT01-399869.webp                                     -> K03869-P001.webp             vrijstaand gemaakt; 
+  K03880-CAT01-399880_Rolgesp.webp                             -> K03880-P001.webp             vrijstaand gemaakt; 
+  K03884-CAT01-399884_Rolgesp_dubbele_tong.webp                -> K03884-P001.webp             vrijstaand gemaakt; 
+  K04859-CAT01-399859a.webp                                    -> K04859-P001.webp             vrijstaand gemaakt; 
+  K04859-CAT02-AKROH_prodictimage2012_0045_399859.webp         -> K04859-P002.webp             vrijstaand gemaakt; 
+  K04866-CAT01-AKROH_prodictimage2012_0044_399866.webp         -> K04866-P001.webp             vrijstaand gemaakt; 
+  K04871-CAT01-399871.webp                                     -> K04871-P001.webp             vrijstaand gemaakt; 
+  K04872-CAT01-399872.webp                                     -> K04872-P001.webp             vrijstaand gemaakt; 
+  K04875-CAT01-AKROH_prodictimage2012_0043_399875.webp         -> K04875-P001.webp             vrijstaand gemaakt; 
+  K04878-CAT01-399878.webp                                     -> K04878-P001.webp             vrijstaand gemaakt; 
+  K04878-CAT02-AKROH_prodictimage2012_0040_399878.webp         -> K04878-P002.webp             vrijstaand gemaakt; 
+  K05876-CAT01-399876.webp                                     -> K05876-P001.webp             vrijstaand gemaakt; 
+  K05877-CAT01-399877.webp                                     -> K05877-P001.webp             vrijstaand gemaakt; 
+  K05879-CAT01-399879_Paniekhaak.webp                          -> K05879-P001.webp             vrijstaand gemaakt; 
+  K06864-CAT01-399864_IMG_6147.webp                            -> K06864-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  K07518-CAT01-Chain_Chain_for_goats.webp                      -> K07518-P001.webp             al vrijstaand; 
+  K07519-CAT01-Chain_Binding_for_Calves_and_Young_Cattle.webp  -> K07519-P001.webp             al vrijstaand; 
+  K07520-CAT01-Chain_Chain_with_Biner.webp                     -> K07520-P001.webp             al vrijstaand; 
+  K07521-CAT01-Chain_Chain_for_Calves_4mm.webp                 -> K07521-P001.webp             al vrijstaand; 
+  K07522-CAT01-Chain_Chain_for_Cow_5mm.webp                    -> K07522-P001.webp             al vrijstaand; 
+  K07523-CAT01-Chain_Chain_for_Cow_6mm.webp                    -> K07523-P001.webp             al vrijstaand; 
+  K07524-CAT01-Chain_Chain_for_Cow_7mm.webp                    -> K07524-P001.webp             al vrijstaand; 
+  K07525-CAT01-Chain_Binding_for_Young_Bulls.webp              -> K07525-P001.webp             al vrijstaand; 
+  K07855-CAT01-399855_chain_with_welded_buckles.webp           -> K07855-P001.webp             vrijstaand gemaakt; 
+  L01005-CAT01-501005_Amerikaanse_kentekenplaat_met_rand_en_plaat.webp -> L01005-K903-S001.webp        al vrijstaand; enige kleurcode
+  L01005-CAT02-501005_Amerikaanse_kentekenplaat_met_rand.webp  -> L01005-K903-S002.webp        al vrijstaand; enige kleurcode
+  L01006-CAT01-501006_Amerikaanse_kentekenplaat_met_rand_en_plaat.webp -> L01006-K903-S001.webp        al vrijstaand; enige kleurcode
+  L01006-CAT02-501006_Amerikaanse_kentekenplaat_zonder_rand_en_pl.webp -> L01006-K903-S002.webp        al vrijstaand; enige kleurcode
+  L01399-CAT01-399399.webp                                     -> L01399-K903-S003.webp        al vrijstaand; enige kleurcode
+  L01400-CAT01-399400.webp                                     -> L01400-K903-S001.webp        al vrijstaand; enige kleurcode
+  L01401-CAT01-399401.webp                                     -> L01401-K903-S001.webp        al vrijstaand; enige kleurcode
+  L01408-CAT01-KTPH_BE_399408_met_plaat.webp                   -> L01408-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  L01408-CAT02-KTPH_DE_460_mm_399408_met_plaat.webp            -> L01408-K903-S002.webp        al vrijstaand; kleur herkend op foto
+  L01408-CAT03-KTPH_DE_399408_met_plaat.webp                   -> L01408-K903-S003.webp        al vrijstaand; kleur herkend op foto
+  L01408-CAT04-KTPH_NL_399408_met_plaat.webp                   -> L01408-K903-S004.webp        al vrijstaand; kleur herkend op foto
+  L01409-CAT01-KTPH_met_rand_399409_zonder_plaat.webp          -> L01409-K903-S004.webp        al vrijstaand; kleur herkend op foto
+  L01409-CAT02-KTPH_zonder_rand_399409_zonder_plaat.webp       -> L01409-K903-S005.webp        al vrijstaand; kleur herkend op foto
+  L01455-CAT01-20211103_kentekenplaat_PP_399455_2.webp         -> L01455-K903-S001.webp        al vrijstaand; enige kleurcode
+  L01455-CAT02-KTPH_indubear_399455.webp                       -> L01455-K903-S002.webp        al vrijstaand; enige kleurcode
+  L01455-CAT03-KTPH_indubear_399455.webp                       -> L01455-K903-S003.webp        al vrijstaand; enige kleurcode
+  L99404-CAT01-399404.webp                                     -> L99404-K902-S002.webp        al vrijstaand; kleur herkend op foto
+  L99406-CAT01-AKROH_399406.webp                               -> L99406-K103-S001.webp        al vrijstaand; kleur herkend op foto
+  L99406-CAT02-Key_tag_02_voor_399406.webp                     -> L99406-K103-S002.webp        al vrijstaand; kleur herkend op foto
+  M02241-CAT01-399241_Cone_grey.webp                           -> M02241-K701-S001.webp        al vrijstaand; enige kleurcode
+  M02950-CAT01-AKROH_399950.webp                               -> M02950-K701-S001.webp        al vrijstaand; kleur herkend op foto
+  M02953-CAT01-399953_Afstandhouder.webp                       -> M02953-K606-S001.webp        vrijstaand gemaakt; van bestaande foto's
+  M02953-CAT02-399953bIMG_6204.webp                            -> M02953-K606-S002.webp        al vrijstaand; van bestaande foto's
+  M03360-CAT01-399360_IMG_5625.webp                            -> M03360-K103-S001.webp        al vrijstaand; kleur herkend op foto
+  M03360-CAT02-399360_IMG_6001.webp                            -> M03360-K103-S002.webp        al vrijstaand; kleur herkend op foto
+  M03776-CAT01-399776_Cover_19.webp                            -> M03776-K903-S001.webp        al vrijstaand; kleur herkend op foto
+  M05001-CAT01-903001_ak.webp                                  -> M05001-K903-S001.webp        al vrijstaand; enige kleurcode
+  M05001-CAT02-903001_vk.webp                                  -> M05001-K903-S002.webp        al vrijstaand; enige kleurcode
+  M05002-CAT01-903002_ak.webp                                  -> M05002-K903-S001.webp        al vrijstaand; enige kleurcode
+  M05002-CAT02-903002_vk.webp                                  -> M05002-K903-S002.webp        al vrijstaand; enige kleurcode
+  M05003-CAT01-903003_ak.webp                                  -> M05003-K903-S001.webp        al vrijstaand; enige kleurcode
+  M05003-CAT02-903003_vk.webp                                  -> M05003-K903-S002.webp        al vrijstaand; enige kleurcode
+  M05004-CAT01-903004_ak.webp                                  -> M05004-K903-S001.webp        al vrijstaand; enige kleurcode
+  M05004-CAT02-903004_vk.webp                                  -> M05004-K903-S002.webp        al vrijstaand; enige kleurcode
+  M06361-CAT01-399361_IMG_5934.webp                            -> M06361-K103-S001.webp        al vrijstaand; kleur herkend op foto
+  M06361-CAT02-399361b_IMG_7414.webp                           -> M06361-K103-S002.webp        onrustige achtergrond (sfeerfoto), niet aangepast; kleur herkend op foto
+  N99501-CAT01-399501_Achter.webp                              -> N99501-P001.webp             al vrijstaand; 
+  N99501-CAT02-399501_Voor.webp                                -> N99501-P002.webp             al vrijstaand; 
+  N99586-CAT01-399586_1.webp                                   -> N99586-W001.webp             al vrijstaand; LET OP: bandvariant onbekend
+  N99586-CAT02-399586_2_IMG_1135.webp                          -> N99586-W002.webp             al vrijstaand; LET OP: bandvariant onbekend
+  N99671-CAT01-IMG_6326_399671.webp                            -> N99671-K910-S001.webp        al vrijstaand; kleur herkend op foto
+  N99897-CAT01-399897.webp                                     -> N99897-K902-S001.webp        al vrijstaand; kleur herkend op foto
+  N99897-CAT02-399897_2_IMG_3570.webp                          -> N99897-K903-S001.webp        onrustige achtergrond (sfeerfoto), niet aangepast; kleur herkend op foto
+  V37001-CAT01-905001_P001_IMG_2374.webp                       -> V37001-K903-S001.webp        al vrijstaand; oude kleur uit bestandsnaam
