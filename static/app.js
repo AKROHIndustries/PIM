@@ -296,7 +296,7 @@ function cardHTML(p) {
   const reasons = checkReasons(p);
   if (reasons.length) flags.push(`<span class="chip warn" title="${esc(reasons.join(' • '))}">⚠ controleren</span>`);
   const img = p.thumbnail
-    ? `<img src="/uploads/${esc(p.thumbnail)}" loading="lazy" alt="">` +
+    ? `<img src="/thumbs/400/${esc(p.thumbnail)}" loading="lazy" decoding="async" alt="">` +
       (p.image_count > 1 ? `<span class="imgcount">${p.image_count} foto's</span>` : '')
     : `<span class="nophoto">geen foto</span>`;
   return `<div class="card" onclick="openDrawer(${jsArg(p.Artikelnummer)})">
@@ -445,7 +445,8 @@ function drawerHTML(p) {
 function photosHTML(images) {
   return images.map(im => `
     <div class="photo-thumb">
-      <img src="/uploads/${esc(im.filename)}" alt="${esc(im.original_name || '')}">
+      <a href="/uploads/${esc(im.filename)}" target="_blank" title="${esc(im.original_name || '')} (origineel openen)">
+        <img src="/thumbs/400/${esc(im.filename)}" loading="lazy" decoding="async" alt="${esc(im.original_name || '')}"></a>
       ${CAN_EDIT ? `<button onclick="deletePhoto(${im.id})" title="Verwijderen">×</button>` : ''}
     </div>`).join('');
 }

@@ -15,7 +15,6 @@ Gebruik:
 import os
 import sys
 import re
-import json
 import sqlite3
 from datetime import datetime
 from collections import defaultdict
@@ -26,7 +25,9 @@ except ImportError:
     print("openpyxl niet geinstalleerd. Installeer met: pip install openpyxl")
     sys.exit(1)
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # de PIM-map
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import pim_common as pc  # noqa: E402
 DB = os.path.join(BASE, 'pim.db')
 
 BASIS_RE = re.compile(r'^([A-Z]\d{5})')
@@ -210,7 +211,7 @@ def main():
     db.commit()
     db.close()
 
-    print(f"\n=== Verrijking klaar ===")
+    print("\n=== Verrijking klaar ===")
     print(f"  {n_totaal} producten bijgewerkt in totaal")
     print(f"  {n_kleur} kleuren aangevuld")
     print(f"  {n_gewicht} gewicht ingevuld")
@@ -220,14 +221,14 @@ def main():
     print(f"  {n_oud_art} oud artikelnummer ingevuld")
 
     # Rapport genereren
-    rapport_pad = os.path.join(BASE, 'rapport_verrijking.txt')
+    rapport_pad = os.path.join(pc.RAPPORTEN, 'rapport_verrijking.txt')
     with open(rapport_pad, 'w', encoding='utf-8') as f:
         f.write("AKROH PIM — Rapport verrijking uit artikellijst\n")
         f.write(f"Gegenereerd: {now}\n")
         f.write(f"Bron: {os.path.basename(path)}\n\n")
         f.write("=" * 70 + "\n\n")
 
-        f.write(f"SAMENVATTING\n")
+        f.write("SAMENVATTING\n")
         f.write(f"  Producten in PIM:               {len(pim_prods)}\n")
         f.write(f"  Producten bijgewerkt:           {n_totaal}\n")
         f.write(f"  Nieuwe productsoort:            {n_soort_nieuw}\n")

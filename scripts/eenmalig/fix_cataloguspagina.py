@@ -12,7 +12,7 @@ import os
 import sqlite3
 from datetime import datetime
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # de PIM-map
 DB = os.path.join(BASE, 'pim.db')
 
 if not os.path.exists(DB):

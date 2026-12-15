@@ -9,16 +9,18 @@ AKROH PIM — gedeelde regels voor productfoto's
 2. Vrijstaand maken: effen achtergrond (wit/grijs/zwart) wordt transparant.
    Sfeer-/toepassingsfoto's (onrustige rand) en close-ups waarbij het product
    de rand raakt worden NIET aangepast.
+3. Hulpfuncties: rode achtergrond herkennen, (bijna) dubbele foto's herkennen.
 """
 import os
 import re
 from collections import Counter
+from functools import lru_cache
 
 import numpy as np
 from PIL import Image
 from scipy import ndimage
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+from pim_common import OUD_NAAR_K, ROOT
 
 # Foto's die NIET vrijstaand gemaakt mogen worden (uitknippen gaat mis,
 # bv. dunne onderdelen die wegvallen). Op naam zoals in het PIM.
@@ -28,27 +30,67 @@ NIET_VRIJSTAAND = {
 
 TYPE_LETTER = {'Atelier (webbing)': 'W', 'Spuitgiet': 'S', 'Inkoop': 'P'}
 
-# Kleurenwaaier: oud kleurnummer (P###) -> nieuwe K-code
-OUD_NAAR_K = {
-    1: 'K903', 2: 'K902', 3: 'K103', 5: 'K504', 6: 'K502', 8: 'K202',
-    9: 'K301', 11: 'K701', 12: 'K604', 13: 'K606', 14: 'K603', 17: 'K702',
-    18: 'K102', 20: 'K503', 24: 'K402', 25: 'K801', 29: 'K507', 40: 'K601',
-    44: 'K505', 62: 'K506', 92: 'K901', 100: 'K605',
-}
-
 VARIANT_RE = re.compile(r'^[A-Z]\d{5}-((?:C\d{3}A\d{3})|K\d{3}|T\d{3})(?=-)')
-NUMMER_RE = re.compile(r'^([A-Z]\d{5})-(?:([A-Z0-9]+)-)?([WSP])(\d{3})\.webp$')
 
 
+@lru_cache(maxsize=1)
 def kleur_hex():
     """K-code -> (r, g, b), uit de COLORMAP in static/app.js."""
-    js = open(os.path.join(BASE, 'static', 'app.js'), encoding='utf-8').read()
+    js = open(os.path.join(ROOT, 'static', 'app.js'), encoding='utf-8').read()
     blok = js[js.index('const COLORMAP'):]
     blok = blok[:blok.index('};')]
     out = {}
     for code, hx in re.findall(r'"(\d{3})":"#([0-9A-Fa-f]{6})"', blok):
         out['K' + code] = tuple(int(hx[i:i + 2], 16) for i in (0, 2, 4))
     return out
+
+
+# ─────────────────────────── hulpfuncties beeld ───────────────────────────
+def to_rgba(im):
+    return im.convert('RGB').convert('RGBA') if im.mode == 'CMYK' else im.convert('RGBA')
+
+
+def red_fraction(im, ring_only):
+    """Aandeel effen rode pixels (alleen de rand, of het hele beeld)."""
+    im = im.convert('RGBA')
+    im.thumbnail((96, 96))
+    w, h = im.size
+    px = im.load()
+    pts = [px[x, y] for x in range(w) for y in range(h)
+           if not ring_only or (x < 4 or y < 4 or x >= w - 4 or y >= h - 4)]
+    total = len(pts)
+    pts = [p for p in pts if p[3] > 200]
+    if len(pts) < 20:
+        return 0.0
+    # Een achtergrond vult de hele rand; bij een vrijstaand product is een
+    # rood product dat de rand raakt geen rode achtergrond.
+    if ring_only and len(pts) < 0.8 * total:
+        return 0.0
+    return sum(1 for r, g, b, a in pts if r > 170 and g < 80 and b < 80) / len(pts)
+
+
+def has_red_background(im):
+    return red_fraction(im, ring_only=True) > 0.5
+
+
+def dhash(im, size=8):
+    """Vingerafdruk om (bijna) identieke foto's te herkennen."""
+    bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
+    bg.alpha_composite(im.convert('RGBA'))
+    px = list(bg.convert('L').resize((size + 1, size), Image.LANCZOS).getdata())
+    bits = 0
+    for y in range(size):
+        for x in range(size):
+            bits = (bits << 1) | (px[y * (size + 1) + x] > px[y * (size + 1) + x + 1])
+    return bits
+
+
+def hamming(a, b):
+    return bin(a ^ b).count('1')
+
+
+def slug(s):
+    return re.sub(r'[^A-Za-z0-9]+', '_', os.path.splitext(s)[0]).strip('_')[:50]
 
 
 # ─────────────────────────── vrijstaand maken ───────────────────────────
@@ -172,3 +214,12 @@ def volgende_naam(code, variant, letter, bezette_namen):
             if m:
                 hoogste = max(hoogste, int(m.group(1)))
     return f'{prefix}{letter}{hoogste + 1:03d}.webp'
+
+
+def nette_naam(db, code, bronnaam, im, bezette_namen):
+    """Naam volgens de AKROH-structuur; geeft (naam, toelichting)."""
+    soort, kleuren = db.execute('SELECT productsoort, beschikbare_kleurcodes FROM products '
+                                'WHERE artikelnummer = ?', (code,)).fetchone()
+    varianten = [m.group(1) for n in bezette_namen if (m := VARIANT_RE.match(n))]
+    variant, toel = bepaal_variant(code, soort, kleuren, bronnaam, im, varianten, kleur_hex())
+    return volgende_naam(code, variant, TYPE_LETTER.get(soort, 'S'), bezette_namen), toel

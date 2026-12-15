@@ -1,7 +1,7 @@
 flask>=3.0
 openpyxl>=3.1
-# Alleen nodig voor de fotoscripts (import_catalogus_fotos.py):
-pillow>=10
+pillow>=10          # thumbnails in de app
+# Alleen nodig voor de fotoscripts (scripts/import_catalogus_fotos.py):
 psd-tools>=1.10
 numpy>=1.26
 scipy>=1.11

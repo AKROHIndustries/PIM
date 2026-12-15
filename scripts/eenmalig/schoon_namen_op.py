@@ -15,12 +15,13 @@ Gebruik:
     python schoon_namen_op.py --uitvoeren   # echt doorvoeren
 """
 import os
-import shutil
 import sqlite3
 import sys
 from datetime import datetime
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # de PIM-map
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import pim_common as pc  # noqa: E402
 DB = os.path.join(BASE, 'pim.db')
 GEBRUIKER = 'naam-opschoning'
 
@@ -227,9 +228,7 @@ def main():
     if not uitvoeren:
         print('\nProefrun: niets gewijzigd. Draai met --uitvoeren om door te voeren.')
         return
-    backup = DB.replace('.db', f'_backup_{datetime.now():%Y%m%d_%H%M%S}.db')
-    shutil.copy2(DB, backup)
-    print(f'Back-up: {backup}')
+    pc.backup_db()
     for code, p, nl, en, opm, _ in plan:
         for kolom, label, nieuw in (('naam_nl', 'Naam NL', nl), ('naam_en', 'Naam EN', en),
                                     ('controleren', 'Controleren', opm)):

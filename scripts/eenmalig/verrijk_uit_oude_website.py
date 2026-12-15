@@ -24,7 +24,6 @@ Gebruik:
 import csv
 import os
 import re
-import shutil
 import sqlite3
 import sys
 from collections import Counter, defaultdict
@@ -32,20 +31,16 @@ from datetime import datetime
 
 import openpyxl
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # de PIM-map
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import pim_common as pc  # noqa: E402
 DB = os.path.join(BASE, 'pim.db')
 CSV_FILE = os.path.join(BASE, 'bronnen', 'AKROH_Product_Database_20231116.csv')
 OMNUMMERING = os.path.join(BASE, 'bronnen', 'Omnummering artikelen tbv Timeline 07-26 .xlsx')
 RAPPORT = os.path.join(BASE, 'rapporten', 'rapport_oude_website.txt')
 GEBRUIKER = 'oude-website-2023'
 
-# Kleurenwaaier: oud kleurnummer -> nieuwe K-code
-OUD_NAAR_K = {
-    1: 'K903', 2: 'K902', 3: 'K103', 5: 'K504', 6: 'K502', 8: 'K202',
-    9: 'K301', 11: 'K701', 12: 'K604', 13: 'K606', 14: 'K603', 17: 'K702',
-    18: 'K102', 20: 'K503', 24: 'K402', 25: 'K801', 29: 'K507', 40: 'K601',
-    44: 'K505', 62: 'K506', 92: 'K901', 100: 'K605',
-}
+OUD_NAAR_K = pc.OUD_NAAR_K  # kleurenwaaier: oud kleurnummer -> nieuwe K-code
 
 COL_MODEL, COL_KLEUR, COL_MATEN, COL_VERPAKKING = 2, 23, 25, 26
 DIM_FIELDS = ['lengte_cm', 'breedte_cm', 'hoogte_cm', 'diameter_cm',
@@ -152,9 +147,7 @@ def main():
     if not uitvoeren:
         print('\nProefrun: niets gewijzigd. Draai met --uitvoeren om door te voeren.')
         return
-    backup = DB.replace('.db', f'_backup_{datetime.now():%Y%m%d_%H%M%S}.db')
-    shutil.copy2(DB, backup)
-    print(f'Back-up: {backup}')
+    pc.backup_db()
     now = datetime.now().isoformat(timespec='seconds')
     for code, veld, waarde in wijzigingen:
         db.execute(f'UPDATE products SET "{veld}" = ?, updated_at = ?, updated_by = ? WHERE artikelnummer = ?',

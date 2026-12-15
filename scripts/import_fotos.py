@@ -31,7 +31,7 @@ import uuid
 import tempfile
 from datetime import datetime
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # de PIM-map
 DB_PATH = os.path.join(BASE, 'pim.db')
 UPLOAD_DIR = os.path.join(BASE, 'uploads')
 ALLOWED = {'.webp', '.jpg', '.jpeg', '.png', '.gif'}

@@ -27,7 +27,7 @@ Open daarna **http://localhost:5000** in je browser.
 
 Bij de eerste start wordt automatisch:
 - de database `pim.db` aangemaakt (SQLite — één bestand, geen aparte databaseserver nodig)
-- alle 495 producten geladen uit `seed_data.json`
+- alle producten geladen uit `seed_data.json`
 - het admin-account aangemaakt
 
 ---
@@ -90,6 +90,11 @@ Open een product → sleep foto's in het vak bovenaan (of klik op
 "Foto's toevoegen"). Foto's worden opgeslagen in de map `uploads/`.
 De eerste foto verschijnt als thumbnail op de productkaart.
 
+Voor de snelheid maakt het PIM automatisch kleine voorbeeldjes (400 px WebP)
+in de map `thumbs/`. De kaarten en het fotovak laden die voorbeeldjes; klik op
+een foto om het origineel te openen. De map `thumbs/` mag je altijd weggooien,
+die wordt vanzelf opnieuw gevuld.
+
 ## Controle-vlaggen
 
 Producten waarvan de data mogelijk onvolledig of onzeker is dragen een
@@ -132,7 +137,7 @@ productfoto's waarvan de bestandsnaam met het artikelnummer begint
 (bv. `B01081-C005A040-01-....webp`)? Koppel ze in één keer met:
 
 ```
-python import_fotos.py pad/naar/fotos.zip
+python scripts/import_fotos.py pad/naar/fotos.zip
 ```
 
 Slaat foto's over die al gekoppeld zijn. Foto's van artikelnummers die nog
@@ -144,19 +149,20 @@ Zet de beelden uit de catalogusmap (InDesign `Links`) om naar WebP en koppel
 ze aan de producten:
 
 ```
-python import_catalogus_fotos.py "T:/Catalogue/Catalogus 2026"   # stap 1: omzetten + plan, wijzigt niets
-python import_catalogus_fotos.py --uitvoeren                     # stap 2: koppelen + beeldbank-export
+python scripts/import_catalogus_fotos.py "T:/Catalogue/Catalogus 2026"   # stap 1: omzetten + plan, wijzigt niets
+python scripts/import_catalogus_fotos.py --uitvoeren                     # stap 2: koppelen + beeldbank-export
 ```
 
 - Koppelen gaat op artikelnummer in de bestandsnaam (oud `399xxx` of nieuw `B01234`);
   bestanden zonder nummer kun je toevoegen aan `HANDMATIG` in het script.
 - Namen volgen de AKROH-structuur: `B01081-C005A040-W001` (webbing),
-  `B02005-K504-S001` (kunststof), `D06089-P001` (inkoop). Zie `fotos_conventie.py`.
+  `B02005-K504-S001` (kunststof), `D06089-P001` (inkoop). Zie `scripts/fotos_conventie.py`.
 - Effen achtergronden (ook rode hulplagen in PSD's) worden transparant;
   sfeerfoto's en close-ups blijven ongewijzigd.
 - Rapport: `rapporten/rapport_catalogus_fotos.txt`; export voor de beeldbank:
   `export_beeldbank/catalogus_2026/` (niet in Git).
-- Alle foto's in het PIM vrijstaand maken: `python import_catalogus_fotos.py --vrijstaand`.
+- Alle foto's in het PIM vrijstaand maken: `python scripts/import_catalogus_fotos.py --vrijstaand`.
+- Alleen de beeldbank-export opnieuw maken: `python scripts/import_catalogus_fotos.py --export`.
 
 Vereist de extra pakketten uit `requirements.txt` (pillow, psd-tools, numpy, scipy).
 
@@ -171,7 +177,7 @@ Knop **Exporteren** rechtsboven:
 
 ## Op de AKROH-server zetten
 
-1. Kopieer de map `akroh-pim/` naar de server (inclusief `pim.db` en `uploads/`
+1. Kopieer de map `PIM/` naar de server (inclusief `pim.db` en `uploads/`
    als je de lokaal ingevoerde data wilt meenemen).
 2. Installeer Python 3.9+ en `pip install -r requirements.txt`.
 3. **Zet een geheime sleutel** (voor veilige sessies):
@@ -193,17 +199,31 @@ Alles staat in twee plekken:
 
 Kopieer die twee regelmatig en je hebt een volledige back-up.
 
+De scripts maken zelf ook een kopie van `pim.db` voordat ze iets wijzigen;
+die staan in `backups/` (niet in Git).
+
 ---
 
 ## Bestandsoverzicht
 
 ```
-akroh-pim/
-├── app.py            # de server (Flask)
-├── seed_data.json    # de 495 producten (alleen gebruikt bij eerste start)
+PIM/
+├── app.py              # de server (Flask)
+├── seed_data.json      # startdata (alleen gebruikt bij eerste start)
 ├── requirements.txt
-├── pim.db            # database (ontstaat bij eerste start)
-├── uploads/          # productfoto's
-├── static/           # css + javascript
-└── templates/        # login- en dashboardpagina
+├── static/             # css + javascript
+├── templates/          # login- en dashboardpagina
+├── scripts/            # hulpscripts (foto's importeren, vrijstaand maken)
+│   ├── pim_common.py   # gedeelde paden, back-up en wijzigingslog
+│   └── eenmalig/       # scripts die al gedraaid zijn (ter naslag)
+├── archief/            # oude master-Excel en exports
+├── rapporten/          # verslagen van de scripts
+│
+│   -- niet in Git --
+├── pim.db              # database (ontstaat bij eerste start)
+├── uploads/            # productfoto's (originelen)
+├── thumbs/             # automatische voorbeeldjes (mag weg)
+├── backups/            # automatische back-ups van pim.db
+├── bronnen/            # brondata (prijslijst, oude website, omnummering)
+└── export_beeldbank/   # exports voor de beeldbank
 ```

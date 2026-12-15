@@ -270,6 +270,7 @@ td .warndot { display:inline-block; width: 8px; height: 8px; border-radius: 50%;
 .photo-add:hover { color: var(--lime-dark); }
 .photo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-top: 13px; }
 .photo-thumb { position: relative; aspect-ratio: 1; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); }
+.photo-thumb a { display: block; width: 100%; height: 100%; }
 .photo-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .photo-thumb button {
   position: absolute; top: 3px; right: 3px;

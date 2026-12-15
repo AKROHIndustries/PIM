@@ -6,7 +6,7 @@ Standaard: http://localhost:5000
 
 Eerste keer opstarten:
   - maakt pim.db aan (SQLite)
-  - laadt 495 producten uit seed_data.json
+  - laadt de producten uit seed_data.json
   - maakt standaard admin-account:  admin / akroh2026   (WIJZIG DIT WACHTWOORD!)
 
 Rollen:
@@ -33,6 +33,9 @@ from werkzeug.utils import secure_filename
 BASE = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE, 'pim.db')
 UPLOAD_DIR = os.path.join(BASE, 'uploads')
+THUMB_DIR = os.path.join(BASE, 'thumbs')        # verkleinde foto's (cache, mag weg)
+THUMB_SIZES = {400}                             # kaart en fotoraster; klik opent origineel
+CACHE_SECONDS = 60 * 60 * 24 * 365              # bestandsnamen zijn uniek -> lang cachen
 SEED_FILE = os.path.join(BASE, 'seed_data.json')
 
 ALLOWED_IMG = {'.jpg', '.jpeg', '.png', '.gif', '.webp'}
@@ -74,7 +77,6 @@ def close_db(exc=None):
 
 def init_db():
     """Maak tabellen aan en seed producten + admin-account bij eerste run."""
-    fresh = not os.path.exists(DB_PATH)
     db = sqlite3.connect(DB_PATH)
     db.execute('PRAGMA foreign_keys = ON')
     prod_cols = ', '.join(f'"{COLMAP[f]}" TEXT DEFAULT \'\'' for f in FIELDS if f != 'Artikelnummer')
@@ -196,7 +198,52 @@ def index():
 @app.route('/uploads/<path:filename>')
 @login_required
 def uploaded_file(filename):
-    return send_from_directory(UPLOAD_DIR, filename)
+    return send_from_directory(UPLOAD_DIR, filename, max_age=CACHE_SECONDS)
+
+
+def thumb_path(size, filename):
+    return os.path.join(THUMB_DIR, str(size), os.path.splitext(filename)[0] + '.webp')
+
+
+def make_thumb(size, filename):
+    """Maakt (eenmalig) een verkleinde WebP van een upload. Geeft het pad terug,
+    of None als het origineel niet te lezen is."""
+    out = thumb_path(size, filename)
+    src = os.path.join(UPLOAD_DIR, filename)
+    if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(src):
+        return out
+    from PIL import Image
+    try:
+        with Image.open(src) as im:
+            im.draft('RGB', (size, size))        # snelle JPEG-voorverkleining
+            im = im.convert('RGBA')
+            im.thumbnail((size, size), Image.LANCZOS)
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            im.save(out, 'WEBP', quality=82, method=4)
+    except (OSError, ValueError):
+        return None
+    return out
+
+
+def remove_upload(filename):
+    """Verwijdert een upload en de bijbehorende thumbnails."""
+    for path in [os.path.join(UPLOAD_DIR, filename)] + [thumb_path(s, filename) for s in THUMB_SIZES]:
+        try:
+            os.remove(path)
+        except OSError:
+            pass
+
+
+@app.route('/thumbs/<int:size>/<path:filename>')
+@login_required
+def thumbnail(size, filename):
+    filename = secure_filename(filename)
+    if size not in THUMB_SIZES or not os.path.exists(os.path.join(UPLOAD_DIR, filename)):
+        return jsonify(error='niet gevonden'), 404
+    out = make_thumb(size, filename)
+    if out is None:   # onleesbaar beeld: lever het origineel
+        return send_from_directory(UPLOAD_DIR, filename, max_age=CACHE_SECONDS)
+    return send_from_directory(os.path.dirname(out), os.path.basename(out), max_age=CACHE_SECONDS)
 
 
 # ─────────────────────────── Auth API ───────────────────────────
@@ -331,12 +378,8 @@ def api_product_update(code):
 @role_required('admin')
 def api_product_delete(code):
     db = get_db()
-    imgs = db.execute('SELECT filename FROM images WHERE product_code = ?', (code,)).fetchall()
-    for im in imgs:
-        try:
-            os.remove(os.path.join(UPLOAD_DIR, im['filename']))
-        except OSError:
-            pass
+    for im in db.execute('SELECT filename FROM images WHERE product_code = ?', (code,)).fetchall():
+        remove_upload(im['filename'])
     db.execute('DELETE FROM images WHERE product_code = ?', (code,))
     db.execute('DELETE FROM products WHERE artikelnummer = ?', (code,))
     log_audit('product verwijderd', code)
@@ -378,10 +421,7 @@ def api_delete_image(img_id):
     row = db.execute('SELECT * FROM images WHERE id = ?', (img_id,)).fetchone()
     if not row:
         return jsonify(error='niet gevonden'), 404
-    try:
-        os.remove(os.path.join(UPLOAD_DIR, row['filename']))
-    except OSError:
-        pass
+    remove_upload(row['filename'])
     db.execute('DELETE FROM images WHERE id = ?', (img_id,))
     log_audit('afbeelding verwijderd', row['product_code'])
     db.commit()
@@ -779,9 +819,18 @@ def api_stats():
     return jsonify(total=total, categories=cats, needs_check=check, with_images=with_img)
 
 
+def warm_thumbs():
+    """Maakt op de achtergrond alle ontbrekende kaart-thumbnails aan."""
+    for fn in sorted(os.listdir(UPLOAD_DIR)):
+        if os.path.splitext(fn)[1].lower() in ALLOWED_IMG:
+            make_thumb(400, fn)
+
+
 if __name__ == '__main__':
     os.makedirs(UPLOAD_DIR, exist_ok=True)
     init_db()
+    import threading
+    threading.Thread(target=warm_thumbs, daemon=True).start()
     print()
     print('  AKROH PIM draait op:  http://localhost:5000')
     print('  Standaard login:      admin / akroh2026')
